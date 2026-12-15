@@ -1,0 +1,9 @@
+dataset,model,clean_macro_mAP50,clean_gt_weighted_mAP50,mean_macro_RD_over_all_conditions,mean_gt_weighted_RD_over_all_conditions,n_conditions,class_filtering
+UAVDT,yolo11n,0.34736606971540557,0.7298511667505663,0.19597032056295188,0.19352501048248585,49,mAP excludes classes without GT; weighted AP uses non-crowd GT counts and excludes classes without GT
+UAVDT,yolo11s_seed42,0.36714041328960845,0.7402987034076045,0.19068532991753417,0.17257256121311818,49,mAP excludes classes without GT; weighted AP uses non-crowd GT counts and excludes classes without GT
+UAVDT,rtdetr_l,0.3503935274573203,0.7084108529406599,0.20293471245799208,0.16668477828753547,49,mAP excludes classes without GT; weighted AP uses non-crowd GT counts and excludes classes without GT
+UAVDT,faster_rcnn_r50_fpn_seed42,0.33152921229072546,0.7027379548718716,0.2553526606565487,0.23284179975146746,49,mAP excludes classes without GT; weighted AP uses non-crowd GT counts and excludes classes without GT
+DroneVehicle,yolo11n,0.5012504405893877,0.8613184888481493,0.40818104272891553,0.2641136924214556,49,mAP excludes classes without GT; weighted AP uses non-crowd GT counts and excludes classes without GT
+DroneVehicle,yolo11s_seed42,0.5671281994955895,0.8665405039821988,0.3935751977010474,0.24547217381734765,49,mAP excludes classes without GT; weighted AP uses non-crowd GT counts and excludes classes without GT
+DroneVehicle,rtdetr_l,0.563572047708866,0.8304278142396831,0.3168871815427532,0.19511786126947164,49,mAP excludes classes without GT; weighted AP uses non-crowd GT counts and excludes classes without GT
+DroneVehicle,faster_rcnn_r50_fpn_seed42,0.503720545265243,0.8305985422612875,0.39170376962603637,0.27457464215414096,49,mAP excludes classes without GT; weighted AP uses non-crowd GT counts and excludes classes without GT

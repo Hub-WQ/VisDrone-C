@@ -1,0 +1,4 @@
+model,bucket,n_composites,mean_point,median_point,ci_lo,ci_hi,p_mean_gt_0,n_superadditive_point
+rtdetr_l,small,42,0.063235,0.04771,0.059143,0.067188,0.000999,36
+rtdetr_l,medium,42,0.082476,0.049254,0.067184,0.095349,0.000999,34
+rtdetr_l,large,42,0.085811,0.05561,0.031234,0.138432,0.004995,29

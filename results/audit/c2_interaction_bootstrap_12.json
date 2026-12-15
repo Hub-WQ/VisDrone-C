@@ -1,0 +1,483 @@
+{
+  "status": "complete",
+  "estimator": "pycocotools point estimate with paired video-block FastEval intervals centered by a full-sample pycocotools bias correction",
+  "draws": 10000,
+  "seed": 42,
+  "models": 12,
+  "conditions": [
+    "clean",
+    "low_light_L2",
+    "rain_L2",
+    "C2_L2"
+  ],
+  "multiplicity": "BH and Holm over 12 fixed model instances",
+  "pooled_C2_minus_rain_mAP50": -0.05513558871261779,
+  "pooled_C2_minus_rain_mAP50_ci95": [
+    -0.06074260342241274,
+    -0.04972519149326119
+  ],
+  "pooled_C2_minus_rain_mAP50_p_two_sided_empirical": 0.00019998000199980003,
+  "rows": [
+    {
+      "model": "faster_rcnn_r50_fpn_seed123",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "metrics": {
+        "clean": 0.36502221096408016,
+        "low_light_L2": 0.354812657951623,
+        "rain_L2": 0.18720759464065004,
+        "C2_L2": 0.1223086323539203
+      },
+      "bias_pycocotools_minus_fast": {
+        "clean": -0.021238001530268336,
+        "low_light_L2": -0.02194699160834207,
+        "rain_L2": -0.01894853399620497,
+        "C2_L2": -0.018168342500538295
+      },
+      "fast_selfcheck_maxdiff": 2.8388963257963695e-07,
+      "C2_minus_rain_mAP50": -0.06489896228672974,
+      "C2_minus_rain_mAP50_ci95": [
+        -0.0724288879220315,
+        -0.05746260004985845
+      ],
+      "C2_minus_rain_mAP50_p_two_sided_empirical": 0.00019998000199980003,
+      "C2_minus_low_light_mAP50": -0.23250402559770267,
+      "C2_minus_low_light_mAP50_ci95": [
+        -0.25948576560494513,
+        -0.2063911601822516
+      ],
+      "extra_RD_of_C2_over_rain": 0.17779455698139995,
+      "extra_RD_of_C2_over_rain_ci95": [
+        0.16124005513855297,
+        0.19300073452026525
+      ],
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "faster_rcnn_r50_fpn_seed42",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "metrics": {
+        "clean": 0.36369221346406627,
+        "low_light_L2": 0.35254094248019413,
+        "rain_L2": 0.19030273704145742,
+        "C2_L2": 0.12073730508158365
+      },
+      "bias_pycocotools_minus_fast": {
+        "clean": -0.02148990335360923,
+        "low_light_L2": -0.022020103511808775,
+        "rain_L2": -0.01896822061604589,
+        "C2_L2": -0.0185406528273471
+      },
+      "fast_selfcheck_maxdiff": 1.3013762761859837e-07,
+      "C2_minus_rain_mAP50": -0.06956543195987377,
+      "C2_minus_rain_mAP50_ci95": [
+        -0.07929579003227281,
+        -0.060575747217884356
+      ],
+      "C2_minus_rain_mAP50_p_two_sided_empirical": 0.00019998000199980003,
+      "C2_minus_low_light_mAP50": -0.23180363739861048,
+      "C2_minus_low_light_mAP50_ci95": [
+        -0.2583598337455393,
+        -0.20703708696174153
+      ],
+      "extra_RD_of_C2_over_rain": 0.19127556044514277,
+      "extra_RD_of_C2_over_rain_ci95": [
+        0.17032711435260978,
+        0.21280665450746925
+      ],
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "faster_rcnn_r50_fpn_seed456",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "metrics": {
+        "clean": 0.3630862885272393,
+        "low_light_L2": 0.3527044299671,
+        "rain_L2": 0.18288805591729004,
+        "C2_L2": 0.11913533964415855
+      },
+      "bias_pycocotools_minus_fast": {
+        "clean": -0.021591745254903705,
+        "low_light_L2": -0.02223859987568222,
+        "rain_L2": -0.019583416598862813,
+        "C2_L2": -0.019667249982253013
+      },
+      "fast_selfcheck_maxdiff": 5.346449957754906e-07,
+      "C2_minus_rain_mAP50": -0.06375271627313149,
+      "C2_minus_rain_mAP50_ci95": [
+        -0.07174091346135517,
+        -0.055111302205335395
+      ],
+      "C2_minus_rain_mAP50_p_two_sided_empirical": 0.00019998000199980003,
+      "C2_minus_low_light_mAP50": -0.23356909032294143,
+      "C2_minus_low_light_mAP50_ci95": [
+        -0.2603187128235397,
+        -0.2082667396135925
+      ],
+      "extra_RD_of_C2_over_rain": 0.17558557920687953,
+      "extra_RD_of_C2_over_rain_ci95": [
+        0.1542217901414721,
+        0.19299963239825357
+      ],
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "rtdetr_l",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "metrics": {
+        "clean": 0.43162567384544476,
+        "low_light_L2": 0.4207963917875367,
+        "rain_L2": 0.34880847708881735,
+        "C2_L2": 0.29299719280372993
+      },
+      "bias_pycocotools_minus_fast": {
+        "clean": -0.031128718484826623,
+        "low_light_L2": -0.03282735193131758,
+        "rain_L2": -0.032624944827639946,
+        "C2_L2": -0.036314714863124764
+      },
+      "fast_selfcheck_maxdiff": 5.028832598119592e-07,
+      "C2_minus_rain_mAP50": -0.055811284285087415,
+      "C2_minus_rain_mAP50_ci95": [
+        -0.06715338994634565,
+        -0.04608829033166049
+      ],
+      "C2_minus_rain_mAP50_p_two_sided_empirical": 0.00019998000199980003,
+      "C2_minus_low_light_mAP50": -0.12779919898380676,
+      "C2_minus_low_light_mAP50_ci95": [
+        -0.1506710431523773,
+        -0.10901581035845291
+      ],
+      "extra_RD_of_C2_over_rain": 0.12930482977959312,
+      "extra_RD_of_C2_over_rain_ci95": [
+        0.1072424218139686,
+        0.15510836029025768
+      ],
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "rtdetr_l_seed123",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "metrics": {
+        "clean": 0.4065457266279922,
+        "low_light_L2": 0.3959028862467751,
+        "rain_L2": 0.32689189486282,
+        "C2_L2": 0.2739316302140354
+      },
+      "bias_pycocotools_minus_fast": {
+        "clean": -0.03545280405784884,
+        "low_light_L2": -0.03750464790807123,
+        "rain_L2": -0.03382762275727613,
+        "C2_L2": -0.03180590358625457
+      },
+      "fast_selfcheck_maxdiff": 5.5302901485920763e-05,
+      "C2_minus_rain_mAP50": -0.052960264648784616,
+      "C2_minus_rain_mAP50_ci95": [
+        -0.06351670654422258,
+        -0.043040061809775085
+      ],
+      "C2_minus_rain_mAP50_p_two_sided_empirical": 0.00019998000199980003,
+      "C2_minus_low_light_mAP50": -0.12197125603273973,
+      "C2_minus_low_light_mAP50_ci95": [
+        -0.14549119216917122,
+        -0.10296116772720813
+      ],
+      "extra_RD_of_C2_over_rain": 0.1302689001014778,
+      "extra_RD_of_C2_over_rain_ci95": [
+        0.10632344160623422,
+        0.15679415157030857
+      ],
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "rtdetr_l_seed456",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "metrics": {
+        "clean": 0.42435122872740866,
+        "low_light_L2": 0.4116034118041827,
+        "rain_L2": 0.3236083456976925,
+        "C2_L2": 0.26229861687802875
+      },
+      "bias_pycocotools_minus_fast": {
+        "clean": -0.03287870437792556,
+        "low_light_L2": -0.0342013947378173,
+        "rain_L2": -0.029445903947802166,
+        "C2_L2": -0.03061862221719569
+      },
+      "fast_selfcheck_maxdiff": 5.8063112222117574e-05,
+      "C2_minus_rain_mAP50": -0.061309728819663734,
+      "C2_minus_rain_mAP50_ci95": [
+        -0.07156654845263555,
+        -0.05215562236113236
+      ],
+      "C2_minus_rain_mAP50_p_two_sided_empirical": 0.00019998000199980003,
+      "C2_minus_low_light_mAP50": -0.14930479492615395,
+      "C2_minus_low_light_mAP50_ci95": [
+        -0.1737503062853857,
+        -0.1300569294297791
+      ],
+      "extra_RD_of_C2_over_rain": 0.14447873522960242,
+      "extra_RD_of_C2_over_rain_ci95": [
+        0.12351765446597208,
+        0.16906464318144415
+      ],
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "yolo11n",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "metrics": {
+        "clean": 0.3069047891059188,
+        "low_light_L2": 0.29820922395523164,
+        "rain_L2": 0.21766920707687254,
+        "C2_L2": 0.17216699795900386
+      },
+      "bias_pycocotools_minus_fast": {
+        "clean": -0.021589644096438376,
+        "low_light_L2": -0.021643431690719417,
+        "rain_L2": -0.02462072456944686,
+        "C2_L2": -0.028752424602740634
+      },
+      "fast_selfcheck_maxdiff": 7.895180392791801e-07,
+      "C2_minus_rain_mAP50": -0.045502209117868675,
+      "C2_minus_rain_mAP50_ci95": [
+        -0.05047200020526535,
+        -0.040095040226517595
+      ],
+      "C2_minus_rain_mAP50_p_two_sided_empirical": 0.00019998000199980003,
+      "C2_minus_low_light_mAP50": -0.12604222599622777,
+      "C2_minus_low_light_mAP50_ci95": [
+        -0.14265599937826964,
+        -0.11153811676774741
+      ],
+      "extra_RD_of_C2_over_rain": 0.14826164573849313,
+      "extra_RD_of_C2_over_rain_ci95": [
+        0.13147642229062143,
+        0.16342595166175256
+      ],
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "yolo11n_seed123",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "metrics": {
+        "clean": 0.30661753468118835,
+        "low_light_L2": 0.29594948010550554,
+        "rain_L2": 0.21883236092158892,
+        "C2_L2": 0.17188019574577018
+      },
+      "bias_pycocotools_minus_fast": {
+        "clean": -0.020785035867952106,
+        "low_light_L2": -0.021001511793070637,
+        "rain_L2": -0.023391160233907776,
+        "C2_L2": -0.027256290124158256
+      },
+      "fast_selfcheck_maxdiff": 0.00021364299751788773,
+      "C2_minus_rain_mAP50": -0.04695216517581874,
+      "C2_minus_rain_mAP50_ci95": [
+        -0.052973866021109456,
+        -0.040708459047244995
+      ],
+      "C2_minus_rain_mAP50_p_two_sided_empirical": 0.00019998000199980003,
+      "C2_minus_low_light_mAP50": -0.12406928435973535,
+      "C2_minus_low_light_mAP50_ci95": [
+        -0.14164693899543968,
+        -0.10912920777998769
+      ],
+      "extra_RD_of_C2_over_rain": 0.1531294197660228,
+      "extra_RD_of_C2_over_rain_ci95": [
+        0.13178008616578207,
+        0.17455956333823
+      ],
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "yolo11n_seed456",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "metrics": {
+        "clean": 0.3104807768337907,
+        "low_light_L2": 0.29899877349497844,
+        "rain_L2": 0.22550218678627143,
+        "C2_L2": 0.17856197436870216
+      },
+      "bias_pycocotools_minus_fast": {
+        "clean": -0.021040137366774236,
+        "low_light_L2": -0.02064044978736368,
+        "rain_L2": -0.022433888906157273,
+        "C2_L2": -0.026293969291333902
+      },
+      "fast_selfcheck_maxdiff": 0.00012217827391119984,
+      "C2_minus_rain_mAP50": -0.046940212417569266,
+      "C2_minus_rain_mAP50_ci95": [
+        -0.052712246612766314,
+        -0.03955161791288439
+      ],
+      "C2_minus_rain_mAP50_p_two_sided_empirical": 0.00019998000199980003,
+      "C2_minus_low_light_mAP50": -0.12043679912627628,
+      "C2_minus_low_light_mAP50_ci95": [
+        -0.13793928720000107,
+        -0.10482751483253111
+      ],
+      "extra_RD_of_C2_over_rain": 0.15118556741661887,
+      "extra_RD_of_C2_over_rain_ci95": [
+        0.13149696848302342,
+        0.1666612765638999
+      ],
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "yolo11s_seed123",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "metrics": {
+        "clean": 0.3779279103798844,
+        "low_light_L2": 0.36735299335733,
+        "rain_L2": 0.2720050166646004,
+        "C2_L2": 0.21260915764271146
+      },
+      "bias_pycocotools_minus_fast": {
+        "clean": -0.021733535383755553,
+        "low_light_L2": -0.02148452053121186,
+        "rain_L2": -0.02242336614461571,
+        "C2_L2": -0.025962605188891458
+      },
+      "fast_selfcheck_maxdiff": 7.30401256893165e-07,
+      "C2_minus_rain_mAP50": -0.05939585902188896,
+      "C2_minus_rain_mAP50_ci95": [
+        -0.0684336205139779,
+        -0.05113347505692543
+      ],
+      "C2_minus_rain_mAP50_p_two_sided_empirical": 0.00019998000199980003,
+      "C2_minus_low_light_mAP50": -0.15474383571461856,
+      "C2_minus_low_light_mAP50_ci95": [
+        -0.1791416128017634,
+        -0.1348889286400202
+      ],
+      "extra_RD_of_C2_over_rain": 0.15716187503110213,
+      "extra_RD_of_C2_over_rain_ci95": [
+        0.1365795254436946,
+        0.17946599265798308
+      ],
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "yolo11s_seed42",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "metrics": {
+        "clean": 0.3802756105012447,
+        "low_light_L2": 0.36880787773457896,
+        "rain_L2": 0.28157202650885776,
+        "C2_L2": 0.23169090495036387
+      },
+      "bias_pycocotools_minus_fast": {
+        "clean": -0.021738983935024825,
+        "low_light_L2": -0.022335377502515852,
+        "rain_L2": -0.02323331405732204,
+        "C2_L2": -0.025035790374975497
+      },
+      "fast_selfcheck_maxdiff": 1.0090068073287384e-06,
+      "C2_minus_rain_mAP50": -0.04988112155849389,
+      "C2_minus_rain_mAP50_ci95": [
+        -0.056110850995512884,
+        -0.04376503221129117
+      ],
+      "C2_minus_rain_mAP50_p_two_sided_empirical": 0.00019998000199980003,
+      "C2_minus_low_light_mAP50": -0.13711697278421509,
+      "C2_minus_low_light_mAP50_ci95": [
+        -0.16012725899020624,
+        -0.11920412585349255
+      ],
+      "extra_RD_of_C2_over_rain": 0.1311709722659971,
+      "extra_RD_of_C2_over_rain_ci95": [
+        0.11559902466875223,
+        0.14663759566441426
+      ],
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "yolo11s_seed456",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "metrics": {
+        "clean": 0.37984370033020265,
+        "low_light_L2": 0.3684628881372867,
+        "rain_L2": 0.28244263596119107,
+        "C2_L2": 0.23778552697468783
+      },
+      "bias_pycocotools_minus_fast": {
+        "clean": -0.021156835578709066,
+        "low_light_L2": -0.021645858862245515,
+        "rain_L2": -0.0216918686203057,
+        "C2_L2": -0.02270984741501872
+      },
+      "fast_selfcheck_maxdiff": 1.4292048373110156e-06,
+      "C2_minus_rain_mAP50": -0.04465710898650324,
+      "C2_minus_rain_mAP50_ci95": [
+        -0.05229479042613305,
+        -0.037404958030296906
+      ],
+      "C2_minus_rain_mAP50_p_two_sided_empirical": 0.00019998000199980003,
+      "C2_minus_low_light_mAP50": -0.1306773611625989,
+      "C2_minus_low_light_mAP50_ci95": [
+        -0.15126546436348418,
+        -0.11433602494223855
+      ],
+      "extra_RD_of_C2_over_rain": 0.1175670649471935,
+      "extra_RD_of_C2_over_rain_ci95": [
+        0.09818018859883351,
+        0.13756894830984873
+      ],
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    }
+  ],
+  "interpretation_constraints": [
+    "The pooled estimand is the mean over the fixed 12 model instances, not a random-effects population of architectures.",
+    "The interval targets the 76-video block population under equal-block resampling; it is not an image-weighted population CI.",
+    "The analysis conditions on one frozen rendering realization of C2 and rain."
+  ]
+}

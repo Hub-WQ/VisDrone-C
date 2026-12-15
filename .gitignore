@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.log
+*.pid
+*.tmp
+*.pt
+*.pth
+.env
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Dataset images, generated conditions, detections, and runtime outputs.
+/data/VisDrone/
+/data/VisDrone-C/
+/data/generated/
+/data/detections/
+/data/external/
+/outputs/
+
+# Local archives and notebooks.
+*.zip
+*.tar.gz
+.ipynb_checkpoints/

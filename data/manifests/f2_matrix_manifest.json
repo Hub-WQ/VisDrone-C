@@ -1,0 +1,182 @@
+[
+  {
+    "condition": "F2_fog_rain_L1",
+    "components": [
+      "fog",
+      "rain"
+    ],
+    "level": 1,
+    "n_images": 548,
+    "status": "ok"
+  },
+  {
+    "condition": "F2_fog_rain_L2",
+    "components": [
+      "fog",
+      "rain"
+    ],
+    "level": 2,
+    "n_images": 548,
+    "status": "ok"
+  },
+  {
+    "condition": "F2_fog_rain_L3",
+    "components": [
+      "fog",
+      "rain"
+    ],
+    "level": 3,
+    "n_images": 548,
+    "status": "ok"
+  },
+  {
+    "condition": "F2_fog_motion_blur_L1",
+    "components": [
+      "fog",
+      "motion_blur"
+    ],
+    "level": 1,
+    "n_images": 548,
+    "status": "ok"
+  },
+  {
+    "condition": "F2_fog_motion_blur_L2",
+    "components": [
+      "fog",
+      "motion_blur"
+    ],
+    "level": 2,
+    "n_images": 548,
+    "status": "ok"
+  },
+  {
+    "condition": "F2_fog_motion_blur_L3",
+    "components": [
+      "fog",
+      "motion_blur"
+    ],
+    "level": 3,
+    "n_images": 548,
+    "status": "ok"
+  },
+  {
+    "condition": "F2_fog_low_light_L1",
+    "components": [
+      "fog",
+      "low_light"
+    ],
+    "level": 1,
+    "n_images": 548,
+    "status": "ok"
+  },
+  {
+    "condition": "F2_fog_low_light_L2",
+    "components": [
+      "fog",
+      "low_light"
+    ],
+    "level": 2,
+    "n_images": 548,
+    "status": "ok"
+  },
+  {
+    "condition": "F2_fog_low_light_L3",
+    "components": [
+      "fog",
+      "low_light"
+    ],
+    "level": 3,
+    "n_images": 548,
+    "status": "ok"
+  },
+  {
+    "condition": "F2_rain_motion_blur_L1",
+    "components": [
+      "rain",
+      "motion_blur"
+    ],
+    "level": 1,
+    "n_images": 548,
+    "status": "ok"
+  },
+  {
+    "condition": "F2_rain_motion_blur_L2",
+    "components": [
+      "rain",
+      "motion_blur"
+    ],
+    "level": 2,
+    "n_images": 548,
+    "status": "ok"
+  },
+  {
+    "condition": "F2_rain_motion_blur_L3",
+    "components": [
+      "rain",
+      "motion_blur"
+    ],
+    "level": 3,
+    "n_images": 548,
+    "status": "ok"
+  },
+  {
+    "condition": "F2_rain_low_light_L1",
+    "components": [
+      "rain",
+      "low_light"
+    ],
+    "level": 1,
+    "n_images": 548,
+    "status": "ok"
+  },
+  {
+    "condition": "F2_rain_low_light_L2",
+    "components": [
+      "rain",
+      "low_light"
+    ],
+    "level": 2,
+    "n_images": 548,
+    "status": "ok"
+  },
+  {
+    "condition": "F2_rain_low_light_L3",
+    "components": [
+      "rain",
+      "low_light"
+    ],
+    "level": 3,
+    "n_images": 548,
+    "status": "ok"
+  },
+  {
+    "condition": "F2_motion_blur_low_light_L1",
+    "components": [
+      "motion_blur",
+      "low_light"
+    ],
+    "level": 1,
+    "n_images": 548,
+    "status": "ok"
+  },
+  {
+    "condition": "F2_motion_blur_low_light_L2",
+    "components": [
+      "motion_blur",
+      "low_light"
+    ],
+    "level": 2,
+    "n_images": 548,
+    "status": "ok"
+  },
+  {
+    "condition": "F2_motion_blur_low_light_L3",
+    "components": [
+      "motion_blur",
+      "low_light"
+    ],
+    "level": 3,
+    "n_images": 548,
+    "status": "ok"
+  }
+]

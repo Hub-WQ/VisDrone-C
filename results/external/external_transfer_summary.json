@@ -1,0 +1,4130 @@
+[
+  {
+    "dataset": "UAVDT",
+    "model": "yolo11n",
+    "external_clean_mAP50": 0.34736606971540557,
+    "external_clean_mAP50_95": 0.19248324291508503,
+    "visdrone_common_clean_mAP50": 0.4914218793279792,
+    "visdrone_common_clean_mAP50_95": 0.3313356177242324,
+    "spearman_L2": 0.9252747252747253,
+    "kendall_L2": 0.8021978021978022,
+    "top3_hits_L2": 2,
+    "spearman_95_L2": 0.9208791208791208,
+    "kendall_95_L2": 0.7802197802197802,
+    "top3_hits_95_L2": 2,
+    "spearman_p_L2": 3.999960000399996e-05,
+    "spearman_L4": 0.9428571428571428,
+    "kendall_L4": 0.8241758241758241,
+    "top3_hits_L4": 2,
+    "spearman_95_L4": 0.9560439560439561,
+    "kendall_95_L4": 0.8461538461538461,
+    "top3_hits_95_L4": 2,
+    "spearman_p_L4": 9.99990000099999e-06,
+    "composite_delta_max": {
+      "C1": {
+        "components": [
+          "low_light",
+          "fog"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.024143841802164362,
+          "external_delta_max": 0.015939613167102545
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.04138173022740879,
+          "external_delta_max": 0.025186523666122326
+        }
+      },
+      "C2": {
+        "components": [
+          "low_light",
+          "rain"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.10552436384615838,
+          "external_delta_max": 0.012882407304823443
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.12380426725815777,
+          "external_delta_max": 0.02779101930470558
+        }
+      },
+      "C3": {
+        "components": [
+          "motion_blur",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.037845448213869703,
+          "external_delta_max": 0.03438197596359566
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.02862233501330569,
+          "external_delta_max": 0.07367919694030661
+        }
+      },
+      "C4": {
+        "components": [
+          "fog",
+          "resolution_drop"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": -0.0001338475754693591,
+          "external_delta_max": -0.007429356820548037
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.030488745721891863,
+          "external_delta_max": 0.025648302691651317
+        }
+      },
+      "C5": {
+        "components": [
+          "low_light",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.02431541325943308,
+          "external_delta_max": -0.048791276590687986
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.03710938552401751,
+          "external_delta_max": -0.06362537114321765
+        }
+      },
+      "C6": {
+        "components": [
+          "rain",
+          "motion_blur"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.007954163039341267,
+          "external_delta_max": -0.024159287822755893
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.016227589943560106,
+          "external_delta_max": 0.0008762492850653558
+        }
+      },
+      "C7": {
+        "components": [
+          "jpeg_compression",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.0020430851359745476,
+          "external_delta_max": -0.023207018198667162
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.005432967549540958,
+          "external_delta_max": -0.032579918182132586
+        }
+      },
+      "C8": {
+        "components": [
+          "low_light",
+          "fog",
+          "gaussian_noise",
+          "resolution_drop"
+        ],
+        "single_level": 1,
+        "mAP50": {
+          "visdrone_delta_max": 0.2913751853987825,
+          "external_delta_max": 0.01780970716927842
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.34133612700324656,
+          "external_delta_max": 0.03247399409881504
+        }
+      }
+    },
+    "f2_delta_max_realizations": {
+      "F2_fog_rain_L2": {
+        "components": [
+          "fog",
+          "rain"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.10165987989942693,
+          "external_delta_max": 0.07401150561710292
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.1012351720799752,
+          "external_delta_max": 0.08146257017263035
+        }
+      },
+      "F2_fog_motion_blur_L2": {
+        "components": [
+          "fog",
+          "motion_blur"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.16287827857982162,
+          "external_delta_max": 0.1574394105239938
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.14411600272638758,
+          "external_delta_max": 0.19574615360675202
+        }
+      },
+      "F2_fog_low_light_L2": {
+        "components": [
+          "fog",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": -0.06223516543247015,
+          "external_delta_max": -0.05626002166484413
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": -0.07112106568734762,
+          "external_delta_max": -0.07222416716598454
+        }
+      },
+      "F2_rain_motion_blur_L2": {
+        "components": [
+          "rain",
+          "motion_blur"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.015092310296381917,
+          "external_delta_max": -0.024159287822755893
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.020479825148381092,
+          "external_delta_max": 0.0008762492850653558
+        }
+      },
+      "F2_rain_low_light_L2": {
+        "components": [
+          "rain",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.04559808490255557,
+          "external_delta_max": -0.011896285539723925
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.05617221592163421,
+          "external_delta_max": -0.008929588746470749
+        }
+      },
+      "F2_motion_blur_low_light_L2": {
+        "components": [
+          "motion_blur",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": -0.009590997559145498,
+          "external_delta_max": -0.0705034462402534
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": -0.0018867849885612076,
+          "external_delta_max": -0.06611450968430788
+        }
+      }
+    },
+    "composite_sign_matches": 5,
+    "composite_sign_compared": 8,
+    "composite_sign_zero_pairs": 0,
+    "composite_sign_agreement": 0.625,
+    "composite_95_sign_matches": 6,
+    "composite_95_sign_compared": 8,
+    "composite_95_sign_zero_pairs": 0,
+    "composite_95_sign_agreement": 0.75,
+    "composite_cross_metric_sign_matches": 4,
+    "composite_cross_metric_compared": 8,
+    "composite_cross_metric_zero_pairs": 0,
+    "composite_internal_metric_sign_matches": 7,
+    "composite_internal_metric_compared": 8,
+    "composite_internal_metric_zero_pairs": 0,
+    "composite_external_metric_sign_matches": 6,
+    "composite_external_metric_compared": 8,
+    "composite_external_metric_zero_pairs": 0,
+    "order_effects": {
+      "C1": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.04225746044638515,
+          "external_reverse_minus_forward": 0.025079703386460817
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.02576136056111933,
+          "external_reverse_minus_forward": 0.018749925665962675
+        }
+      },
+      "C2": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.021496288309874406,
+          "external_reverse_minus_forward": 0.00860727714609566
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.012722987212674564,
+          "external_reverse_minus_forward": 0.0070681017195041995
+        }
+      },
+      "C3": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.008629635715919987,
+          "external_reverse_minus_forward": 0.013424027962447294
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.002357561980932635,
+          "external_reverse_minus_forward": 0.014911498254233532
+        }
+      },
+      "C4": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.0005502316146443476,
+          "external_reverse_minus_forward": -0.0005747620250575736
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.0004030204145198113,
+          "external_reverse_minus_forward": -0.00016581199787416012
+        }
+      },
+      "C5": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.00678875971484727,
+          "external_reverse_minus_forward": 0.0005176915994571374
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.004577602422839028,
+          "external_reverse_minus_forward": -0.0001586695188982301
+        }
+      },
+      "C6": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": -0.04774507316900144,
+          "external_reverse_minus_forward": -0.08296279475681162
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": -0.024350158151200528,
+          "external_reverse_minus_forward": -0.03778654936672558
+        }
+      },
+      "C7": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.004192426951368067,
+          "external_reverse_minus_forward": 0.0039955074596075835
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.0008173567505573576,
+          "external_reverse_minus_forward": 0.0014167903911078694
+        }
+      }
+    },
+    "order_sign_matches": 6,
+    "order_sign_compared": 7,
+    "order_sign_zero_pairs": 0,
+    "order_sign_agreement": 0.8571428571428571,
+    "order_95_sign_matches": 5,
+    "order_95_sign_compared": 7,
+    "order_95_sign_zero_pairs": 0,
+    "order_95_sign_agreement": 0.7142857142857143,
+    "order_cross_metric_sign_matches": 5,
+    "order_cross_metric_compared": 7,
+    "order_cross_metric_zero_pairs": 0,
+    "order_internal_metric_sign_matches": 7,
+    "order_internal_metric_compared": 7,
+    "order_internal_metric_zero_pairs": 0,
+    "order_external_metric_sign_matches": 6,
+    "order_external_metric_compared": 7,
+    "order_external_metric_zero_pairs": 0,
+    "family_RD": {
+      "L2": {
+        "families": [
+          "low_light",
+          "overexposure",
+          "contrast_drop",
+          "motion_blur",
+          "gaussian_blur",
+          "gaussian_noise",
+          "salt_pepper",
+          "fog",
+          "rain",
+          "snow",
+          "lens_flare",
+          "jpeg_compression",
+          "resolution_drop",
+          "color_shift"
+        ],
+        "mAP50": {
+          "visdrone_RD": [
+            0.014506761491788324,
+            0.056330441721785654,
+            0.11319274624354723,
+            0.39662756558631707,
+            0.026508979842394455,
+            0.027317809017186126,
+            0.5935138297134774,
+            0.1706236697522749,
+            0.2140242543001964,
+            0.17145122694867257,
+            0.042744052612998115,
+            0.01069913248390628,
+            0.01656328197884391,
+            0.1394755650430813
+          ],
+          "external_RD": [
+            -0.004070523713605316,
+            0.021587874092161435,
+            0.035385382952675445,
+            0.3971623497401896,
+            0.020963649777242188,
+            -0.05109946836061512,
+            0.4136345075069878,
+            0.06012015121570087,
+            0.05506703198048146,
+            0.1152302781194735,
+            0.0481049510340152,
+            0.004894422031644679,
+            0.016178249871395906,
+            0.053987133214105115
+          ]
+        },
+        "mAP50_95": {
+          "visdrone_RD": [
+            0.020247429107963292,
+            0.06304755805136726,
+            0.1298857477034955,
+            0.5007943667609758,
+            0.04850073848699308,
+            0.033704402020415074,
+            0.6465227171535428,
+            0.18878017628173463,
+            0.23530683704053415,
+            0.19900760942415824,
+            0.05032224117404879,
+            0.015696272538245397,
+            0.04937098778789897,
+            0.15183000682405906
+          ],
+          "external_RD": [
+            -0.016391408671583577,
+            0.04388214730936015,
+            0.07311210572869363,
+            0.45876990633059317,
+            -0.013870588889517298,
+            -0.06577050309837888,
+            0.4509571556589649,
+            0.10176629665077698,
+            0.11485989082251054,
+            0.17850861987426972,
+            0.06415509068286913,
+            -0.01852154418549862,
+            0.049824810108595984,
+            0.03558184138593613
+          ]
+        }
+      },
+      "L4": {
+        "families": [
+          "low_light",
+          "overexposure",
+          "contrast_drop",
+          "motion_blur",
+          "gaussian_blur",
+          "gaussian_noise",
+          "salt_pepper",
+          "fog",
+          "rain",
+          "snow",
+          "lens_flare",
+          "jpeg_compression",
+          "resolution_drop",
+          "color_shift"
+        ],
+        "mAP50": {
+          "visdrone_RD": [
+            0.044226592445636016,
+            0.4029441928951752,
+            0.9932841206876737,
+            0.7737259236180611,
+            0.10016692620400203,
+            0.06095083815430337,
+            0.8475659915544607,
+            0.8199287199369643,
+            0.31172519571823665,
+            0.25695380252678346,
+            0.0834106966880704,
+            0.0891948655249715,
+            0.920186513751784,
+            0.19941718296574876
+          ],
+          "external_RD": [
+            -0.012310728050511865,
+            0.2608134489399181,
+            0.9904989855926135,
+            0.7977508770949684,
+            0.11774845559441874,
+            -0.03234696472536678,
+            0.7223531730907823,
+            0.7037653950627035,
+            0.09051377585437771,
+            0.1779071864103613,
+            0.08289826325743617,
+            0.052347799147325395,
+            0.9712986410593809,
+            0.08248568478189484
+          ]
+        },
+        "mAP50_95": {
+          "visdrone_RD": [
+            0.04987685525209954,
+            0.44051772102909587,
+            0.9919710834444101,
+            0.8485496828641296,
+            0.12892289304984245,
+            0.07719342975565259,
+            0.8737712504369767,
+            0.8405056929368784,
+            0.3509975455744628,
+            0.29637251809996396,
+            0.0937339489582071,
+            0.11324420918335006,
+            0.9439921241955262,
+            0.19884741276259227
+          ],
+          "external_RD": [
+            -0.03086290746057537,
+            0.3326810974003335,
+            0.9878980658414122,
+            0.8436106986564778,
+            0.06883357920059391,
+            -0.04127276944077498,
+            0.7569228287561265,
+            0.7147194415058309,
+            0.1635248912952996,
+            0.24627344226471481,
+            0.10953273879567595,
+            0.017975698004009163,
+            0.9593647649791935,
+            0.02617274627783222
+          ]
+        }
+      }
+    },
+    "spearman_q_BH_L2": 9.142765715199992e-05,
+    "spearman_BH_significant_L2": true,
+    "spearman_q_BH_L4": 3.999960000399996e-05,
+    "spearman_BH_significant_L4": true
+  },
+  {
+    "dataset": "UAVDT",
+    "model": "yolo11s_seed42",
+    "external_clean_mAP50": 0.36714041328960845,
+    "external_clean_mAP50_95": 0.20803721889070642,
+    "visdrone_common_clean_mAP50": 0.5659479759582909,
+    "visdrone_common_clean_mAP50_95": 0.39664629120906936,
+    "spearman_L2": 0.643956043956044,
+    "kendall_L2": 0.4945054945054945,
+    "top3_hits_L2": 2,
+    "spearman_95_L2": 0.8021978021978022,
+    "kendall_95_L2": 0.6923076923076923,
+    "top3_hits_95_L2": 2,
+    "spearman_p_L2": 0.014409855901440985,
+    "spearman_L4": 0.9384615384615385,
+    "kendall_L4": 0.8461538461538461,
+    "top3_hits_L4": 2,
+    "spearman_95_L4": 0.9296703296703297,
+    "kendall_95_L4": 0.8241758241758241,
+    "top3_hits_95_L4": 2,
+    "spearman_p_L4": 9.99990000099999e-06,
+    "composite_delta_max": {
+      "C1": {
+        "components": [
+          "low_light",
+          "fog"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.046489846144302904,
+          "external_delta_max": 0.02809701171006349
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.0491495131694418,
+          "external_delta_max": 0.032963350922514914
+        }
+      },
+      "C2": {
+        "components": [
+          "low_light",
+          "rain"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.08797593939922399,
+          "external_delta_max": 0.016253021374832102
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.10088278763962832,
+          "external_delta_max": 0.02484107469497035
+        }
+      },
+      "C3": {
+        "components": [
+          "motion_blur",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.11440344989899714,
+          "external_delta_max": 0.07760845527043941
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.08988082258079244,
+          "external_delta_max": 0.06413722674995304
+        }
+      },
+      "C4": {
+        "components": [
+          "fog",
+          "resolution_drop"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.018950529665309135,
+          "external_delta_max": 0.021882136745125454
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.049580070815717636,
+          "external_delta_max": 0.0728698281439314
+        }
+      },
+      "C5": {
+        "components": [
+          "low_light",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.01682740201395995,
+          "external_delta_max": 0.015727317567705158
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.024949935941208416,
+          "external_delta_max": 0.04309344668576204
+        }
+      },
+      "C6": {
+        "components": [
+          "rain",
+          "motion_blur"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.03591234104870927,
+          "external_delta_max": -0.028937620896240912
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.03138186151366806,
+          "external_delta_max": -0.012569788365220047
+        }
+      },
+      "C7": {
+        "components": [
+          "jpeg_compression",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.02581323438137733,
+          "external_delta_max": 0.019687389292931515
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.021901336093957953,
+          "external_delta_max": 0.025255774825699906
+        }
+      },
+      "C8": {
+        "components": [
+          "low_light",
+          "fog",
+          "gaussian_noise",
+          "resolution_drop"
+        ],
+        "single_level": 1,
+        "mAP50": {
+          "visdrone_delta_max": 0.2878800497890459,
+          "external_delta_max": -0.021222852667768098
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.3367894302391127,
+          "external_delta_max": 0.06813168611563014
+        }
+      }
+    },
+    "f2_delta_max_realizations": {
+      "F2_fog_rain_L2": {
+        "components": [
+          "fog",
+          "rain"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.11069835606462369,
+          "external_delta_max": -0.017492224063112367
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.11482756044720754,
+          "external_delta_max": 0.022572773610275557
+        }
+      },
+      "F2_fog_motion_blur_L2": {
+        "components": [
+          "fog",
+          "motion_blur"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.16128562073213276,
+          "external_delta_max": 0.1422009922559711
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.1391876427150056,
+          "external_delta_max": 0.10746659454859042
+        }
+      },
+      "F2_fog_low_light_L2": {
+        "components": [
+          "fog",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": -0.046063705865754784,
+          "external_delta_max": -0.06115838677632583
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": -0.05322649120995486,
+          "external_delta_max": -0.09781351312729712
+        }
+      },
+      "F2_rain_motion_blur_L2": {
+        "components": [
+          "rain",
+          "motion_blur"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.033620504377114946,
+          "external_delta_max": -0.028937620896240912
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.030794904645654042,
+          "external_delta_max": -0.012569788365220047
+        }
+      },
+      "F2_rain_low_light_L2": {
+        "components": [
+          "rain",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.049863742045430925,
+          "external_delta_max": 0.002940863146606368
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.05397323829110667,
+          "external_delta_max": 0.003300130889357003
+        }
+      },
+      "F2_motion_blur_low_light_L2": {
+        "components": [
+          "motion_blur",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": -0.008258020656635723,
+          "external_delta_max": -0.0163768232191136
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": -0.01094574661073544,
+          "external_delta_max": -0.009955170174468342
+        }
+      }
+    },
+    "composite_sign_matches": 6,
+    "composite_sign_compared": 8,
+    "composite_sign_zero_pairs": 0,
+    "composite_sign_agreement": 0.75,
+    "composite_95_sign_matches": 7,
+    "composite_95_sign_compared": 8,
+    "composite_95_sign_zero_pairs": 0,
+    "composite_95_sign_agreement": 0.875,
+    "composite_cross_metric_sign_matches": 6,
+    "composite_cross_metric_compared": 8,
+    "composite_cross_metric_zero_pairs": 0,
+    "composite_internal_metric_sign_matches": 8,
+    "composite_internal_metric_compared": 8,
+    "composite_internal_metric_zero_pairs": 0,
+    "composite_external_metric_sign_matches": 7,
+    "composite_external_metric_compared": 8,
+    "composite_external_metric_zero_pairs": 0,
+    "order_effects": {
+      "C1": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.04634214724482916,
+          "external_reverse_minus_forward": 0.03276926388862167
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.02908901743672465,
+          "external_reverse_minus_forward": 0.0272064550921709
+        }
+      },
+      "C2": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.023598796359947716,
+          "external_reverse_minus_forward": 0.004887431273687459
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.014430863213993533,
+          "external_reverse_minus_forward": 0.00448131804160079
+        }
+      },
+      "C3": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.032181980806490526,
+          "external_reverse_minus_forward": 0.02081791709903766
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.015248643783491882,
+          "external_reverse_minus_forward": 0.011400243609741442
+        }
+      },
+      "C4": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": -0.0006365159227222916,
+          "external_reverse_minus_forward": -0.0005262593138842253
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": -0.0003534497427887806,
+          "external_reverse_minus_forward": -0.00043505923309056227
+        }
+      },
+      "C5": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.008635322861039518,
+          "external_reverse_minus_forward": 0.0029678163638497956
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.004927355360140384,
+          "external_reverse_minus_forward": 0.003654011099769955
+        }
+      },
+      "C6": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": -0.0701235459385267,
+          "external_reverse_minus_forward": -0.0799132081702783
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": -0.03715666676407917,
+          "external_reverse_minus_forward": -0.04380209424721918
+        }
+      },
+      "C7": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.010312225177488477,
+          "external_reverse_minus_forward": 0.007202598265889648
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.004326274917660494,
+          "external_reverse_minus_forward": 0.006772854331940553
+        }
+      }
+    },
+    "order_sign_matches": 7,
+    "order_sign_compared": 7,
+    "order_sign_zero_pairs": 0,
+    "order_sign_agreement": 1.0,
+    "order_95_sign_matches": 7,
+    "order_95_sign_compared": 7,
+    "order_95_sign_zero_pairs": 0,
+    "order_95_sign_agreement": 1.0,
+    "order_cross_metric_sign_matches": 7,
+    "order_cross_metric_compared": 7,
+    "order_cross_metric_zero_pairs": 0,
+    "order_internal_metric_sign_matches": 7,
+    "order_internal_metric_compared": 7,
+    "order_internal_metric_zero_pairs": 0,
+    "order_external_metric_sign_matches": 7,
+    "order_external_metric_compared": 7,
+    "order_external_metric_zero_pairs": 0,
+    "family_RD": {
+      "L2": {
+        "families": [
+          "low_light",
+          "overexposure",
+          "contrast_drop",
+          "motion_blur",
+          "gaussian_blur",
+          "gaussian_noise",
+          "salt_pepper",
+          "fog",
+          "rain",
+          "snow",
+          "lens_flare",
+          "jpeg_compression",
+          "resolution_drop",
+          "color_shift"
+        ],
+        "mAP50": {
+          "visdrone_RD": [
+            0.014308775162545488,
+            0.044805671408352774,
+            0.08194334908756552,
+            0.3870486623895048,
+            0.02909068542581046,
+            0.04258457512557707,
+            0.648948500440047,
+            0.11971127160444223,
+            0.1538135380945586,
+            0.14225273362607546,
+            0.028739277151417643,
+            0.013800350466151842,
+            0.01337458126238607,
+            0.17092905259722838
+          ],
+          "external_RD": [
+            0.006994289519649778,
+            -0.007842624895690157,
+            -0.028080568512541027,
+            0.4595341325052626,
+            0.009226766974160873,
+            -0.01761163984848185,
+            0.5839928999457267,
+            0.00425818657229769,
+            0.03652525179502947,
+            0.04333004397048638,
+            0.04676362240068564,
+            -0.008368254691216057,
+            -0.043565348939772264,
+            0.033705970911090816
+          ]
+        },
+        "mAP50_95": {
+          "visdrone_RD": [
+            0.02481108680863645,
+            0.06204710825709413,
+            0.11007386599502335,
+            0.5160936736990507,
+            0.04204250911812376,
+            0.052602384225350705,
+            0.6967603191891255,
+            0.15352035347004744,
+            0.196729754017829,
+            0.17166924757362828,
+            0.03096257020191964,
+            0.012566228470841281,
+            0.053720997909148034,
+            0.16749887978472344
+          ],
+          "external_RD": [
+            0.005759730708093783,
+            0.022481463634717966,
+            0.020015688472460103,
+            0.5642737682879285,
+            -0.03430264629959725,
+            0.005255895397442778,
+            0.6222158859077968,
+            0.0995007747018798,
+            0.08941934333589793,
+            0.05476705243835157,
+            0.06464769301307319,
+            -0.023588386396541604,
+            0.013564186630369578,
+            0.03417419963186196
+          ]
+        }
+      },
+      "L4": {
+        "families": [
+          "low_light",
+          "overexposure",
+          "contrast_drop",
+          "motion_blur",
+          "gaussian_blur",
+          "gaussian_noise",
+          "salt_pepper",
+          "fog",
+          "rain",
+          "snow",
+          "lens_flare",
+          "jpeg_compression",
+          "resolution_drop",
+          "color_shift"
+        ],
+        "mAP50": {
+          "visdrone_RD": [
+            0.04096027400465224,
+            0.26967968943185394,
+            0.9275224493923274,
+            0.8124732733465259,
+            0.09952203470772147,
+            0.0879996714187265,
+            0.8748163235979243,
+            0.5842943537675298,
+            0.23788295310927038,
+            0.2344345549055192,
+            0.07133383069221734,
+            0.12370222812462255,
+            0.9456675386339548,
+            0.2215142835983035
+          ],
+          "external_RD": [
+            0.0062163833882227714,
+            0.12920240294632257,
+            0.8777711221248352,
+            0.8242091109614537,
+            0.08522372644800337,
+            0.0032302116391469044,
+            0.8008309482226122,
+            0.4348440840395951,
+            0.10388502121653613,
+            0.08817518881314265,
+            0.07339979152747342,
+            0.0488011459068304,
+            0.9694763948662096,
+            0.05230190902141074
+          ]
+        },
+        "mAP50_95": {
+          "visdrone_RD": [
+            0.056018793981244104,
+            0.3212262959785731,
+            0.9351743143190878,
+            0.8840924908246661,
+            0.14110195417099383,
+            0.10386824868429544,
+            0.9019576494556879,
+            0.6288568283412338,
+            0.29362821131374683,
+            0.2779804700840469,
+            0.0803369566577513,
+            0.1649469520808814,
+            0.959440882542469,
+            0.22156223449740267
+          ],
+          "external_RD": [
+            0.004716862065795103,
+            0.23647384050025538,
+            0.8807648305341877,
+            0.8507447454513458,
+            0.012023438708111187,
+            0.03663181706053636,
+            0.8225952809857024,
+            0.4852113072229094,
+            0.19605031945279056,
+            0.12210094158413091,
+            0.0974772899905568,
+            0.03953603564321731,
+            0.9630220819127685,
+            0.02567089912524119
+          ]
+        }
+      }
+    },
+    "spearman_q_BH_L2": 0.01537051296153705,
+    "spearman_BH_significant_L2": true,
+    "spearman_q_BH_L4": 3.999960000399996e-05,
+    "spearman_BH_significant_L4": true
+  },
+  {
+    "dataset": "UAVDT",
+    "model": "rtdetr_l",
+    "external_clean_mAP50": 0.3503935274573203,
+    "external_clean_mAP50_95": 0.1942603569755927,
+    "visdrone_common_clean_mAP50": 0.5981720208297509,
+    "visdrone_common_clean_mAP50_95": 0.42302344648148765,
+    "spearman_L2": 0.6659340659340659,
+    "kendall_L2": 0.4945054945054945,
+    "top3_hits_L2": 2,
+    "spearman_95_L2": 0.6483516483516484,
+    "kendall_95_L2": 0.4945054945054945,
+    "top3_hits_95_L2": 2,
+    "spearman_p_L2": 0.012069879301206989,
+    "spearman_L4": 0.8021978021978022,
+    "kendall_L4": 0.6263736263736264,
+    "top3_hits_L4": 3,
+    "spearman_95_L4": 0.8373626373626374,
+    "kendall_95_L4": 0.6923076923076923,
+    "top3_hits_95_L4": 3,
+    "spearman_p_L4": 0.0006999930000699993,
+    "composite_delta_max": {
+      "C1": {
+        "components": [
+          "low_light",
+          "fog"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.04369955571215994,
+          "external_delta_max": 0.014483965869688364
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.04135494227328644,
+          "external_delta_max": 0.019598262640325534
+        }
+      },
+      "C2": {
+        "components": [
+          "low_light",
+          "rain"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.10603751675444453,
+          "external_delta_max": 0.033471403883027405
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.11500206651683664,
+          "external_delta_max": 0.046184745022245274
+        }
+      },
+      "C3": {
+        "components": [
+          "motion_blur",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.060385393998653836,
+          "external_delta_max": 0.11599227274323703
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.05826489572504778,
+          "external_delta_max": 0.12181110685018426
+        }
+      },
+      "C4": {
+        "components": [
+          "fog",
+          "resolution_drop"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.05051626465235859,
+          "external_delta_max": 0.04444528627138783
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.05575416342990855,
+          "external_delta_max": 0.09757159106005209
+        }
+      },
+      "C5": {
+        "components": [
+          "low_light",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.01650400142511075,
+          "external_delta_max": 0.018864459040131246
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.015684685147480337,
+          "external_delta_max": 0.024855867308328963
+        }
+      },
+      "C6": {
+        "components": [
+          "rain",
+          "motion_blur"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.03569348474201273,
+          "external_delta_max": 0.06101532284351763
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.021957048865740902,
+          "external_delta_max": 0.05492169498410937
+        }
+      },
+      "C7": {
+        "components": [
+          "jpeg_compression",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.03727022658846955,
+          "external_delta_max": 0.011161155048527785
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.04000002285658348,
+          "external_delta_max": 0.01837913274106269
+        }
+      },
+      "C8": {
+        "components": [
+          "low_light",
+          "fog",
+          "gaussian_noise",
+          "resolution_drop"
+        ],
+        "single_level": 1,
+        "mAP50": {
+          "visdrone_delta_max": 0.3145626167997914,
+          "external_delta_max": 0.09779871299884824
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.3568806063618559,
+          "external_delta_max": 0.1811119586452803
+        }
+      }
+    },
+    "f2_delta_max_realizations": {
+      "F2_fog_rain_L2": {
+        "components": [
+          "fog",
+          "rain"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.06732909346709193,
+          "external_delta_max": 0.010642014588922527
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.07111382317825374,
+          "external_delta_max": 0.02063208521019065
+        }
+      },
+      "F2_fog_motion_blur_L2": {
+        "components": [
+          "fog",
+          "motion_blur"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.05809866213429271,
+          "external_delta_max": 0.009503644573277181
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.03848056065000849,
+          "external_delta_max": 0.022258174791604968
+        }
+      },
+      "F2_fog_low_light_L2": {
+        "components": [
+          "fog",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.002017253233414812,
+          "external_delta_max": -0.03411966622110189
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": -0.009377922105316058,
+          "external_delta_max": -0.05498625678316296
+        }
+      },
+      "F2_rain_motion_blur_L2": {
+        "components": [
+          "rain",
+          "motion_blur"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.039027826709036706,
+          "external_delta_max": 0.06101532284351763
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.026578227712474423,
+          "external_delta_max": 0.05492169498410937
+        }
+      },
+      "F2_rain_low_light_L2": {
+        "components": [
+          "rain",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.05040756229087778,
+          "external_delta_max": 0.01993430691072271
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.057570197730081624,
+          "external_delta_max": 0.02882550859354277
+        }
+      },
+      "F2_motion_blur_low_light_L2": {
+        "components": [
+          "motion_blur",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": -0.010544968187729542,
+          "external_delta_max": -0.008019780722034853
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.00014016385479587168,
+          "external_delta_max": 0.005810863128690391
+        }
+      }
+    },
+    "composite_sign_matches": 8,
+    "composite_sign_compared": 8,
+    "composite_sign_zero_pairs": 0,
+    "composite_sign_agreement": 1.0,
+    "composite_95_sign_matches": 8,
+    "composite_95_sign_compared": 8,
+    "composite_95_sign_zero_pairs": 0,
+    "composite_95_sign_agreement": 1.0,
+    "composite_cross_metric_sign_matches": 8,
+    "composite_cross_metric_compared": 8,
+    "composite_cross_metric_zero_pairs": 0,
+    "composite_internal_metric_sign_matches": 8,
+    "composite_internal_metric_compared": 8,
+    "composite_internal_metric_zero_pairs": 0,
+    "composite_external_metric_sign_matches": 8,
+    "composite_external_metric_compared": 8,
+    "composite_external_metric_zero_pairs": 0,
+    "order_effects": {
+      "C1": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.030156862092948655,
+          "external_reverse_minus_forward": 0.01703039809552981
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.018762160778608677,
+          "external_reverse_minus_forward": 0.014488815368059904
+        }
+      },
+      "C2": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.02235027204951484,
+          "external_reverse_minus_forward": 0.004743311159657648
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.014107974747870955,
+          "external_reverse_minus_forward": 0.0033722114654634594
+        }
+      },
+      "C3": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.01815186121886131,
+          "external_reverse_minus_forward": -1.3811512909550627e-05
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.0086693971583807,
+          "external_reverse_minus_forward": 0.002755261167625797
+        }
+      },
+      "C4": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": -0.0014755169581533445,
+          "external_reverse_minus_forward": -0.0003067390204849474
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": -0.0010397302602104808,
+          "external_reverse_minus_forward": -0.0007388991440041015
+        }
+      },
+      "C5": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.006127611094308039,
+          "external_reverse_minus_forward": -0.001165157532722727
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.005172128837654444,
+          "external_reverse_minus_forward": 0.001451113832708878
+        }
+      },
+      "C6": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": -0.05111785518569813,
+          "external_reverse_minus_forward": -0.021075908415446015
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": -0.023889244811964652,
+          "external_reverse_minus_forward": -0.011385790669033585
+        }
+      },
+      "C7": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.013884720864990041,
+          "external_reverse_minus_forward": 0.017711830067915213
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.007840098890621677,
+          "external_reverse_minus_forward": 0.011416308056077684
+        }
+      }
+    },
+    "order_sign_matches": 5,
+    "order_sign_compared": 7,
+    "order_sign_zero_pairs": 0,
+    "order_sign_agreement": 0.7142857142857143,
+    "order_95_sign_matches": 7,
+    "order_95_sign_compared": 7,
+    "order_95_sign_zero_pairs": 0,
+    "order_95_sign_agreement": 1.0,
+    "order_cross_metric_sign_matches": 5,
+    "order_cross_metric_compared": 7,
+    "order_cross_metric_zero_pairs": 0,
+    "order_internal_metric_sign_matches": 7,
+    "order_internal_metric_compared": 7,
+    "order_internal_metric_zero_pairs": 0,
+    "order_external_metric_sign_matches": 5,
+    "order_external_metric_compared": 7,
+    "order_external_metric_zero_pairs": 0,
+    "family_RD": {
+      "L2": {
+        "families": [
+          "low_light",
+          "overexposure",
+          "contrast_drop",
+          "motion_blur",
+          "gaussian_blur",
+          "gaussian_noise",
+          "salt_pepper",
+          "fog",
+          "rain",
+          "snow",
+          "lens_flare",
+          "jpeg_compression",
+          "resolution_drop",
+          "color_shift"
+        ],
+        "mAP50": {
+          "visdrone_RD": [
+            0.015793399819139717,
+            0.045737542742604845,
+            0.07079636842234965,
+            0.4865306099422243,
+            0.09044034023984034,
+            0.058152086429126566,
+            0.6580868421350582,
+            0.06401020132084197,
+            0.11143704676597085,
+            0.10490429753870562,
+            0.028047896093990936,
+            0.04510758435297966,
+            0.12084520099749049,
+            0.12724045776865012
+          ],
+          "external_RD": [
+            0.02122106422586744,
+            -0.007627659445768956,
+            0.04099586058490123,
+            0.4299893273010847,
+            -0.0058247271316007,
+            0.07832655611506152,
+            0.6509997298654426,
+            0.06530846940534663,
+            0.04280014060624956,
+            0.18683858249575178,
+            0.04054206712274421,
+            0.011649180383004252,
+            0.05049199189187424,
+            0.05541464069967525
+          ]
+        },
+        "mAP50_95": {
+          "visdrone_RD": [
+            0.020157213275971437,
+            0.05027231302091348,
+            0.07781699771362595,
+            0.5977336587726099,
+            0.10622068061537758,
+            0.06564356470339314,
+            0.7030506553507744,
+            0.07621985120439392,
+            0.14419115649737074,
+            0.12398809368404505,
+            0.03170436004759317,
+            0.046764039269464194,
+            0.1614861808436818,
+            0.12888461350978425
+          ],
+          "external_RD": [
+            0.02149404396671784,
+            0.012785775259090831,
+            0.07738639955618844,
+            0.5590312944700525,
+            -0.06056466755620309,
+            0.09864735830562772,
+            0.6590181142523389,
+            0.11531388161128976,
+            0.06903849706404123,
+            0.2528780147819042,
+            0.06314823110418519,
+            0.008506773480920927,
+            0.13655550350505874,
+            0.05726182187945127
+          ]
+        }
+      },
+      "L4": {
+        "families": [
+          "low_light",
+          "overexposure",
+          "contrast_drop",
+          "motion_blur",
+          "gaussian_blur",
+          "gaussian_noise",
+          "salt_pepper",
+          "fog",
+          "rain",
+          "snow",
+          "lens_flare",
+          "jpeg_compression",
+          "resolution_drop",
+          "color_shift"
+        ],
+        "mAP50": {
+          "visdrone_RD": [
+            0.027922513401109527,
+            0.17040250460614176,
+            0.3983707669355778,
+            0.8003513848974473,
+            0.19411492868177485,
+            0.09135436715262064,
+            0.8067285480651376,
+            0.30571947199571164,
+            0.1923687251741048,
+            0.19775669040681762,
+            0.06284885210486478,
+            0.174995738634693,
+            0.9754566003734172,
+            0.18236000798632276
+          ],
+          "external_RD": [
+            0.02849686764112106,
+            0.016122663362134464,
+            0.2530318888502093,
+            0.7807484749765107,
+            0.023220075799019916,
+            0.11326318310130136,
+            0.7309023273316959,
+            0.17985708420675872,
+            0.06276324502711059,
+            0.27458114311195086,
+            0.03866739071430366,
+            0.11704587768207123,
+            0.9758299117191865,
+            0.08483848216466536
+          ]
+        },
+        "mAP50_95": {
+          "visdrone_RD": [
+            0.03696171847860727,
+            0.20256673181067186,
+            0.43630112607172084,
+            0.8664592024870863,
+            0.21886696727034918,
+            0.1109167828776076,
+            0.8406558644591738,
+            0.3489667203648556,
+            0.2455394900697084,
+            0.2417652514763555,
+            0.07513148571106262,
+            0.2246304780260468,
+            0.9785417802290103,
+            0.1852777153559871
+          ],
+          "external_RD": [
+            0.03295525458264478,
+            0.06515809943440118,
+            0.3280159460151111,
+            0.8514665181223176,
+            -0.0381137212526371,
+            0.14363071393762009,
+            0.7544944388787742,
+            0.28220569923554606,
+            0.11090325724958296,
+            0.37287716561240364,
+            0.06048630767734827,
+            0.14284910935643724,
+            0.9805665341327251,
+            0.0950327517004158
+          ]
+        }
+      }
+    },
+    "spearman_q_BH_L2": 0.013794147772807987,
+    "spearman_BH_significant_L2": true,
+    "spearman_q_BH_L4": 0.001119988800111999,
+    "spearman_BH_significant_L4": true
+  },
+  {
+    "dataset": "UAVDT",
+    "model": "faster_rcnn_r50_fpn_seed42",
+    "external_clean_mAP50": 0.33152921229072546,
+    "external_clean_mAP50_95": 0.17277251055999995,
+    "visdrone_common_clean_mAP50": 0.5170498395549922,
+    "visdrone_common_clean_mAP50_95": 0.34345833760472266,
+    "spearman_L2": 0.8725274725274725,
+    "kendall_L2": 0.7582417582417582,
+    "top3_hits_L2": 2,
+    "spearman_95_L2": 0.8813186813186813,
+    "kendall_95_L2": 0.7582417582417582,
+    "top3_hits_95_L2": 2,
+    "spearman_p_L2": 0.00011999880001199988,
+    "spearman_L4": 0.9692307692307692,
+    "kendall_L4": 0.8901098901098901,
+    "top3_hits_L4": 2,
+    "spearman_95_L4": 0.9516483516483516,
+    "kendall_95_L4": 0.8681318681318682,
+    "top3_hits_95_L4": 3,
+    "spearman_p_L4": 9.99990000099999e-06,
+    "composite_delta_max": {
+      "C1": {
+        "components": [
+          "low_light",
+          "fog"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.028121225448434678,
+          "external_delta_max": 0.03129800127948046
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.03547078203310719,
+          "external_delta_max": 0.030399351010642034
+        }
+      },
+      "C2": {
+        "components": [
+          "low_light",
+          "rain"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.1786484124523366,
+          "external_delta_max": 0.13357909720893596
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.19718471548511657,
+          "external_delta_max": 0.1673797401290561
+        }
+      },
+      "C3": {
+        "components": [
+          "motion_blur",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.07490048818592798,
+          "external_delta_max": 0.19027937696818265
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.05830039151520494,
+          "external_delta_max": 0.16716011733972835
+        }
+      },
+      "C4": {
+        "components": [
+          "fog",
+          "resolution_drop"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.05788780167466778,
+          "external_delta_max": 0.05856498025552198
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.08353446094641262,
+          "external_delta_max": 0.0859768107983939
+        }
+      },
+      "C5": {
+        "components": [
+          "low_light",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.017435258510547426,
+          "external_delta_max": -0.01329261236064569
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.017195295849717913,
+          "external_delta_max": -0.026749448111352797
+        }
+      },
+      "C6": {
+        "components": [
+          "rain",
+          "motion_blur"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.05377751691090915,
+          "external_delta_max": 0.10175734151065396
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.03848724356910105,
+          "external_delta_max": 0.09356143098909953
+        }
+      },
+      "C7": {
+        "components": [
+          "jpeg_compression",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.00882634999716217,
+          "external_delta_max": 0.005868633424711764
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.00519961183889972,
+          "external_delta_max": -0.0034146082023711333
+        }
+      },
+      "C8": {
+        "components": [
+          "low_light",
+          "fog",
+          "gaussian_noise",
+          "resolution_drop"
+        ],
+        "single_level": 1,
+        "mAP50": {
+          "visdrone_delta_max": 0.36826074452824076,
+          "external_delta_max": 0.14263071464212837
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.42290182397390064,
+          "external_delta_max": 0.16039070904179897
+        }
+      }
+    },
+    "f2_delta_max_realizations": {
+      "F2_fog_rain_L2": {
+        "components": [
+          "fog",
+          "rain"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": -0.10828576748374358,
+          "external_delta_max": 0.1052042870464659
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": -0.12259752496823928,
+          "external_delta_max": 0.10706176117292016
+        }
+      },
+      "F2_fog_motion_blur_L2": {
+        "components": [
+          "fog",
+          "motion_blur"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.12413542718754034,
+          "external_delta_max": 0.12769900119247124
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.0894227105687122,
+          "external_delta_max": 0.08402852682106154
+        }
+      },
+      "F2_fog_low_light_L2": {
+        "components": [
+          "fog",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": -0.05408834111909973,
+          "external_delta_max": -0.05134331115100152
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": -0.05431225017620023,
+          "external_delta_max": -0.06438542823692989
+        }
+      },
+      "F2_rain_motion_blur_L2": {
+        "components": [
+          "rain",
+          "motion_blur"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.040616686241825684,
+          "external_delta_max": 0.10175734151065396
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.034984661216366675,
+          "external_delta_max": 0.09356143098909953
+        }
+      },
+      "F2_rain_low_light_L2": {
+        "components": [
+          "rain",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.08265088886141653,
+          "external_delta_max": 0.06504240230591204
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.09529080796831452,
+          "external_delta_max": 0.08121993054471432
+        }
+      },
+      "F2_motion_blur_low_light_L2": {
+        "components": [
+          "motion_blur",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": -0.0011695840398061597,
+          "external_delta_max": 0.0010111779541359112
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.01805938840490151,
+          "external_delta_max": 0.004740064334376737
+        }
+      }
+    },
+    "composite_sign_matches": 7,
+    "composite_sign_compared": 8,
+    "composite_sign_zero_pairs": 0,
+    "composite_sign_agreement": 0.875,
+    "composite_95_sign_matches": 6,
+    "composite_95_sign_compared": 8,
+    "composite_95_sign_zero_pairs": 0,
+    "composite_95_sign_agreement": 0.75,
+    "composite_cross_metric_sign_matches": 6,
+    "composite_cross_metric_compared": 8,
+    "composite_cross_metric_zero_pairs": 0,
+    "composite_internal_metric_sign_matches": 8,
+    "composite_internal_metric_compared": 8,
+    "composite_internal_metric_zero_pairs": 0,
+    "composite_external_metric_sign_matches": 7,
+    "composite_external_metric_compared": 8,
+    "composite_external_metric_zero_pairs": 0,
+    "order_effects": {
+      "C1": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.042501774309164575,
+          "external_reverse_minus_forward": 0.02739800921274943
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.024545453138847206,
+          "external_reverse_minus_forward": 0.016376204273478384
+        }
+      },
+      "C2": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.0334062754695362,
+          "external_reverse_minus_forward": 0.02272191647420929
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.019330376929585474,
+          "external_reverse_minus_forward": 0.014886046611258266
+        }
+      },
+      "C3": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.027460596862397657,
+          "external_reverse_minus_forward": 0.05638458563610954
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.011749149409430594,
+          "external_reverse_minus_forward": 0.026288224967873475
+        }
+      },
+      "C4": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.00020768442042340407,
+          "external_reverse_minus_forward": -0.0003833161861268586
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": -0.00021047341270882813,
+          "external_reverse_minus_forward": -0.0008504779239839194
+        }
+      },
+      "C5": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.003998678948851975,
+          "external_reverse_minus_forward": -0.0008007791955648158
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.0019509256657194163,
+          "external_reverse_minus_forward": -0.00048661614383280205
+        }
+      },
+      "C6": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": -0.07470911775092652,
+          "external_reverse_minus_forward": -0.11055764534506611
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": -0.0419956290312374,
+          "external_reverse_minus_forward": -0.05990130071387582
+        }
+      },
+      "C7": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.014587426133285175,
+          "external_reverse_minus_forward": 0.011987980158423228
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.008618168693950018,
+          "external_reverse_minus_forward": 0.007688468628779338
+        }
+      }
+    },
+    "order_sign_matches": 5,
+    "order_sign_compared": 7,
+    "order_sign_zero_pairs": 0,
+    "order_sign_agreement": 0.7142857142857143,
+    "order_95_sign_matches": 6,
+    "order_95_sign_compared": 7,
+    "order_95_sign_zero_pairs": 0,
+    "order_95_sign_agreement": 0.8571428571428571,
+    "order_cross_metric_sign_matches": 5,
+    "order_cross_metric_compared": 7,
+    "order_cross_metric_zero_pairs": 0,
+    "order_internal_metric_sign_matches": 6,
+    "order_internal_metric_compared": 7,
+    "order_internal_metric_zero_pairs": 0,
+    "order_external_metric_sign_matches": 7,
+    "order_external_metric_compared": 7,
+    "order_external_metric_zero_pairs": 0,
+    "family_RD": {
+      "L2": {
+        "families": [
+          "low_light",
+          "overexposure",
+          "contrast_drop",
+          "motion_blur",
+          "gaussian_blur",
+          "gaussian_noise",
+          "salt_pepper",
+          "fog",
+          "rain",
+          "snow",
+          "lens_flare",
+          "jpeg_compression",
+          "resolution_drop",
+          "color_shift"
+        ],
+        "mAP50": {
+          "visdrone_RD": [
+            0.015701404719862193,
+            0.0489741761709017,
+            0.0691152030172468,
+            0.48270619095688394,
+            0.11451144167562696,
+            0.02981236500426765,
+            0.5844687951810906,
+            0.11196479780880567,
+            0.3481439317988185,
+            0.24251910517153796,
+            0.046405262787439734,
+            0.004419254249235251,
+            0.03113740348480065,
+            0.016922292899075955
+          ],
+          "external_RD": [
+            -0.013584630468081149,
+            0.08412873276080984,
+            0.10316396142898232,
+            0.3744128009999975,
+            0.07711504937858998,
+            0.08142375127241412,
+            0.5330421058897725,
+            0.12952154614957806,
+            0.12063712799239029,
+            0.15705338659265916,
+            0.09085634552688107,
+            -0.005875272356003455,
+            0.08474599371949826,
+            0.012342857940092464
+          ]
+        },
+        "mAP50_95": {
+          "visdrone_RD": [
+            0.0175810894053932,
+            0.05489625035026245,
+            0.0743753450320045,
+            0.568021842389834,
+            0.14085957221829892,
+            0.055321123541007954,
+            0.6367305981415174,
+            0.12635694250864085,
+            0.40154220087724296,
+            0.27901342584090855,
+            0.043865541905439794,
+            0.011147870464284466,
+            0.06732726856378157,
+            0.021626713991513502
+          ],
+          "external_RD": [
+            -0.022930747007849042,
+            0.13747321535306245,
+            0.15661123616333059,
+            0.43594136044304765,
+            0.01980737356462387,
+            0.10286149344530661,
+            0.5474014948190984,
+            0.19223928392239512,
+            0.19323277528163008,
+            0.2398536804970489,
+            0.12166471825434758,
+            -0.021024002572600665,
+            0.17057037511883402,
+            0.003726141112364211
+          ]
+        }
+      },
+      "L4": {
+        "families": [
+          "low_light",
+          "overexposure",
+          "contrast_drop",
+          "motion_blur",
+          "gaussian_blur",
+          "gaussian_noise",
+          "salt_pepper",
+          "fog",
+          "rain",
+          "snow",
+          "lens_flare",
+          "jpeg_compression",
+          "resolution_drop",
+          "color_shift"
+        ],
+        "mAP50": {
+          "visdrone_RD": [
+            0.03505742924586652,
+            0.3154859543870473,
+            0.807432773570752,
+            0.7739727520928108,
+            0.20612281247946024,
+            0.04838491601049033,
+            0.7994276134184659,
+            0.6825405977704911,
+            0.45590879567778586,
+            0.39239137927171897,
+            0.08945325296696978,
+            0.08383148291078693,
+            0.9707833839176853,
+            0.0219116938500349
+          ],
+          "external_RD": [
+            -0.004427464292700606,
+            0.2687230564338483,
+            0.7256751068346967,
+            0.7612868360769791,
+            0.18221748746813896,
+            0.10820681956325248,
+            0.7673201173292151,
+            0.612777195506329,
+            0.22064844431339695,
+            0.27377236185497184,
+            0.14778292006302157,
+            0.015784174898251156,
+            0.9724557564964903,
+            -0.010694609371421438
+          ]
+        },
+        "mAP50_95": {
+          "visdrone_RD": [
+            0.04530977718114542,
+            0.3521361267552654,
+            0.8049140501011149,
+            0.843422348969283,
+            0.2513203281371262,
+            0.07481020177348179,
+            0.818116118827587,
+            0.695259682167921,
+            0.535034526891981,
+            0.44342838103216015,
+            0.10056263400798668,
+            0.10757845666349726,
+            0.9752655665528575,
+            0.02835165633778166
+          ],
+          "external_RD": [
+            -0.01467849743503071,
+            0.37535246592233446,
+            0.706239877534985,
+            0.8029264351961329,
+            0.13174652702005424,
+            0.1365609678598143,
+            0.7744623157927686,
+            0.6289884792262321,
+            0.30324706143946595,
+            0.39104631778117616,
+            0.18642362022577227,
+            -0.0030422047177341934,
+            0.9762819608310194,
+            -0.026836294988213355
+          ]
+        }
+      }
+    },
+    "spearman_q_BH_L2": 0.00023999760002399976,
+    "spearman_BH_significant_L2": true,
+    "spearman_q_BH_L4": 3.999960000399996e-05,
+    "spearman_BH_significant_L4": true
+  },
+  {
+    "dataset": "DroneVehicle",
+    "model": "yolo11n",
+    "external_clean_mAP50": 0.5012504405893877,
+    "external_clean_mAP50_95": 0.30892516669341885,
+    "visdrone_common_clean_mAP50": 0.4564079006223173,
+    "visdrone_common_clean_mAP50_95": 0.30830906147008197,
+    "spearman_L2": 0.7098901098901099,
+    "kendall_L2": 0.5824175824175825,
+    "top3_hits_L2": 2,
+    "spearman_95_L2": 0.7362637362637363,
+    "kendall_95_L2": 0.6043956043956044,
+    "top3_hits_95_L2": 2,
+    "spearman_p_L2": 0.005629943700562994,
+    "spearman_L4": 0.9384615384615385,
+    "kendall_L4": 0.8021978021978022,
+    "top3_hits_L4": 3,
+    "spearman_95_L4": 0.9384615384615385,
+    "kendall_95_L4": 0.8241758241758241,
+    "top3_hits_95_L4": 3,
+    "spearman_p_L4": 9.99990000099999e-06,
+    "composite_delta_max": {
+      "C1": {
+        "components": [
+          "low_light",
+          "fog"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.020917993751893293,
+          "external_delta_max": 0.025928695370146915
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.03539960900415637,
+          "external_delta_max": 0.03602216932081587
+        }
+      },
+      "C2": {
+        "components": [
+          "low_light",
+          "rain"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.11600423936186352,
+          "external_delta_max": 0.07854846830680615
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.13169865162917743,
+          "external_delta_max": 0.09118401069744594
+        }
+      },
+      "C3": {
+        "components": [
+          "motion_blur",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.03423427667421508,
+          "external_delta_max": 0.27736883011393787
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.02260935721957047,
+          "external_delta_max": 0.1798299054538418
+        }
+      },
+      "C4": {
+        "components": [
+          "fog",
+          "resolution_drop"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.005674720819869167,
+          "external_delta_max": 0.14981497435024071
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.03211472738419782,
+          "external_delta_max": 0.17105337487864253
+        }
+      },
+      "C5": {
+        "components": [
+          "low_light",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.026563523976131657,
+          "external_delta_max": -0.01150191203325357
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.03586580011660876,
+          "external_delta_max": -0.00576862463902908
+        }
+      },
+      "C6": {
+        "components": [
+          "rain",
+          "motion_blur"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.011520400132123632,
+          "external_delta_max": 0.004828219782670007
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.016178517418313998,
+          "external_delta_max": -0.0011850163700030114
+        }
+      },
+      "C7": {
+        "components": [
+          "jpeg_compression",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.005165208416810861,
+          "external_delta_max": 0.06549165867419593
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.010112150136689813,
+          "external_delta_max": 0.06932481935862667
+        }
+      },
+      "C8": {
+        "components": [
+          "low_light",
+          "fog",
+          "gaussian_noise",
+          "resolution_drop"
+        ],
+        "single_level": 1,
+        "mAP50": {
+          "visdrone_delta_max": 0.30470138857909956,
+          "external_delta_max": 0.2857630869857085
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.3533659410394005,
+          "external_delta_max": 0.3018357673440619
+        }
+      }
+    },
+    "f2_delta_max_realizations": {
+      "F2_fog_rain_L2": {
+        "components": [
+          "fog",
+          "rain"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.1267445628433819,
+          "external_delta_max": 0.1948676051771427
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.12522850743484937,
+          "external_delta_max": 0.19695913802653436
+        }
+      },
+      "F2_fog_motion_blur_L2": {
+        "components": [
+          "fog",
+          "motion_blur"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.16802656879179295,
+          "external_delta_max": 0.19744952589393072
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.14766867792208083,
+          "external_delta_max": 0.1418106423315516
+        }
+      },
+      "F2_fog_low_light_L2": {
+        "components": [
+          "fog",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": -0.0727952835206483,
+          "external_delta_max": -0.11628500810134429
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": -0.08027031657574438,
+          "external_delta_max": -0.11064247258849469
+        }
+      },
+      "F2_rain_motion_blur_L2": {
+        "components": [
+          "rain",
+          "motion_blur"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.015756333418389334,
+          "external_delta_max": 0.004828219782670007
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.018834180209092666,
+          "external_delta_max": -0.0011850163700030114
+        }
+      },
+      "F2_rain_low_light_L2": {
+        "components": [
+          "rain",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.05380381860661479,
+          "external_delta_max": 0.015951793758848642
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.06389433484910595,
+          "external_delta_max": 0.02403182129051587
+        }
+      },
+      "F2_motion_blur_low_light_L2": {
+        "components": [
+          "motion_blur",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": -0.012976011796588527,
+          "external_delta_max": -0.019206365436740813
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": -0.003998949493851711,
+          "external_delta_max": -0.013677388682351355
+        }
+      }
+    },
+    "composite_sign_matches": 7,
+    "composite_sign_compared": 8,
+    "composite_sign_zero_pairs": 0,
+    "composite_sign_agreement": 0.875,
+    "composite_95_sign_matches": 6,
+    "composite_95_sign_compared": 8,
+    "composite_95_sign_zero_pairs": 0,
+    "composite_95_sign_agreement": 0.75,
+    "composite_cross_metric_sign_matches": 6,
+    "composite_cross_metric_compared": 8,
+    "composite_cross_metric_zero_pairs": 0,
+    "composite_internal_metric_sign_matches": 8,
+    "composite_internal_metric_compared": 8,
+    "composite_internal_metric_zero_pairs": 0,
+    "composite_external_metric_sign_matches": 7,
+    "composite_external_metric_compared": 8,
+    "composite_external_metric_zero_pairs": 0,
+    "order_effects": {
+      "C1": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.04225746044638515,
+          "external_reverse_minus_forward": 0.07128468152293349
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.02576136056111933,
+          "external_reverse_minus_forward": 0.045308398949864354
+        }
+      },
+      "C2": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.021496288309874406,
+          "external_reverse_minus_forward": 0.0313766106965942
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.012722987212674564,
+          "external_reverse_minus_forward": 0.02074500130636392
+        }
+      },
+      "C3": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.008629635715919987,
+          "external_reverse_minus_forward": 0.12862972889912366
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.002357561980932635,
+          "external_reverse_minus_forward": 0.05016984938766226
+        }
+      },
+      "C4": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.0005502316146443476,
+          "external_reverse_minus_forward": -0.00013249350219685097
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.0004030204145198113,
+          "external_reverse_minus_forward": -0.00023558068753370964
+        }
+      },
+      "C5": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.00678875971484727,
+          "external_reverse_minus_forward": 0.004044289545661606
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.004577602422839028,
+          "external_reverse_minus_forward": 0.004835216809926324
+        }
+      },
+      "C6": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": -0.04774507316900144,
+          "external_reverse_minus_forward": -0.14038237037236895
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": -0.024350158151200528,
+          "external_reverse_minus_forward": -0.054850126700917996
+        }
+      },
+      "C7": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.004192426951368067,
+          "external_reverse_minus_forward": 0.054914407375476204
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.0008173567505573576,
+          "external_reverse_minus_forward": 0.03556853533105167
+        }
+      }
+    },
+    "order_sign_matches": 6,
+    "order_sign_compared": 7,
+    "order_sign_zero_pairs": 0,
+    "order_sign_agreement": 0.8571428571428571,
+    "order_95_sign_matches": 6,
+    "order_95_sign_compared": 7,
+    "order_95_sign_zero_pairs": 0,
+    "order_95_sign_agreement": 0.8571428571428571,
+    "order_cross_metric_sign_matches": 6,
+    "order_cross_metric_compared": 7,
+    "order_cross_metric_zero_pairs": 0,
+    "order_internal_metric_sign_matches": 7,
+    "order_internal_metric_compared": 7,
+    "order_internal_metric_zero_pairs": 0,
+    "order_external_metric_sign_matches": 7,
+    "order_external_metric_compared": 7,
+    "order_external_metric_zero_pairs": 0,
+    "family_RD": {
+      "L2": {
+        "families": [
+          "low_light",
+          "overexposure",
+          "contrast_drop",
+          "motion_blur",
+          "gaussian_blur",
+          "gaussian_noise",
+          "salt_pepper",
+          "fog",
+          "rain",
+          "snow",
+          "lens_flare",
+          "jpeg_compression",
+          "resolution_drop",
+          "color_shift"
+        ],
+        "mAP50": {
+          "visdrone_RD": [
+            0.014103861194721188,
+            0.06493042928454397,
+            0.12038788752002001,
+            0.4226021478733983,
+            0.021004225796664912,
+            0.023620693232291396,
+            0.6169967152439442,
+            0.18601519966029778,
+            0.21390636225378737,
+            0.17815834785054954,
+            0.04257490039181131,
+            0.009204564538404555,
+            0.014439900054662917,
+            0.13315253015481435
+          ],
+          "external_RD": [
+            -0.012234084533630396,
+            0.11352937064721798,
+            0.20532711850922114,
+            0.5867797111251943,
+            0.10542669831887305,
+            0.20848382285720413,
+            0.9948774760256078,
+            0.34308455207066785,
+            0.20834433398174793,
+            0.19533764238079537,
+            0.06000947418653539,
+            0.04991777436446118,
+            0.2583550217573767,
+            0.11747549672966603
+          ]
+        },
+        "mAP50_95": {
+          "visdrone_RD": [
+            0.021982325792113303,
+            0.07097908469277713,
+            0.13549665127265748,
+            0.523942389804695,
+            0.036744277107652386,
+            0.03296817078685151,
+            0.667346150251815,
+            0.20337582871759535,
+            0.23492544215289551,
+            0.20742178342004353,
+            0.04991571952236637,
+            0.014813302242553856,
+            0.04579176505543092,
+            0.1445299753581031
+          ],
+          "external_RD": [
+            -0.012314536139218103,
+            0.1197596793681543,
+            0.20725300198639304,
+            0.7328284675187196,
+            0.11404454646777047,
+            0.2284788157855392,
+            0.9943756934898503,
+            0.3539882870362597,
+            0.24249073023926918,
+            0.20542213510561458,
+            0.06925343727789021,
+            0.05344979074151438,
+            0.27955781811739167,
+            0.13220545712618442
+          ]
+        }
+      },
+      "L4": {
+        "families": [
+          "low_light",
+          "overexposure",
+          "contrast_drop",
+          "motion_blur",
+          "gaussian_blur",
+          "gaussian_noise",
+          "salt_pepper",
+          "fog",
+          "rain",
+          "snow",
+          "lens_flare",
+          "jpeg_compression",
+          "resolution_drop",
+          "color_shift"
+        ],
+        "mAP50": {
+          "visdrone_RD": [
+            0.04345930078591703,
+            0.44919250418234646,
+            0.9945766768687013,
+            0.78647329501425,
+            0.10128277656344706,
+            0.060871718326127096,
+            0.8632894996436239,
+            0.8416188017229193,
+            0.32270098234715744,
+            0.271488264020149,
+            0.09056761415613165,
+            0.0949199477380044,
+            0.9234269676456788,
+            0.1923384536425287
+          ],
+          "external_RD": [
+            -0.0011533701890847155,
+            0.5889133459212191,
+            0.9909399147938124,
+            0.8903030579896523,
+            0.32602207749698353,
+            0.29583147585030445,
+            0.9999982727718313,
+            0.8111973730525607,
+            0.385867614323647,
+            0.3365071223216286,
+            0.1451474165776806,
+            0.33208978730506916,
+            0.9958599387597307,
+            0.22486324060911014
+          ]
+        },
+        "mAP50_95": {
+          "visdrone_RD": [
+            0.05187513067880051,
+            0.48302937489421055,
+            0.9935285732101469,
+            0.8595610018455531,
+            0.12269860459890103,
+            0.08001833270379863,
+            0.886622401634823,
+            0.8593163022447141,
+            0.35991149401964745,
+            0.3098694431170215,
+            0.09851122620088515,
+            0.12431784790473648,
+            0.943158943338334,
+            0.19250391318340968
+          ],
+          "external_RD": [
+            0.001060442123481784,
+            0.5995229104830516,
+            0.9888797080024047,
+            0.9468804477362691,
+            0.330926045437046,
+            0.3217878963431044,
+            0.9999991323528373,
+            0.8321050534359882,
+            0.4305044835194697,
+            0.3569427372358986,
+            0.16340867107629573,
+            0.3600991430628215,
+            0.9969648703078947,
+            0.22628686833254638
+          ]
+        }
+      }
+    },
+    "spearman_q_BH_L2": 0.007506591600750658,
+    "spearman_BH_significant_L2": true,
+    "spearman_q_BH_L4": 3.999960000399996e-05,
+    "spearman_BH_significant_L4": true
+  },
+  {
+    "dataset": "DroneVehicle",
+    "model": "yolo11s_seed42",
+    "external_clean_mAP50": 0.5671281994955895,
+    "external_clean_mAP50_95": 0.35496863431063336,
+    "visdrone_common_clean_mAP50": 0.5322614011973013,
+    "visdrone_common_clean_mAP50_95": 0.3719341499102738,
+    "spearman_L2": 0.5208791208791209,
+    "kendall_L2": 0.4065934065934066,
+    "top3_hits_L2": 2,
+    "spearman_95_L2": 0.7054945054945055,
+    "kendall_95_L2": 0.5384615384615384,
+    "top3_hits_95_L2": 2,
+    "spearman_p_L2": 0.059239407605923944,
+    "spearman_L4": 0.9164835164835164,
+    "kendall_L4": 0.8021978021978022,
+    "top3_hits_L4": 3,
+    "spearman_95_L4": 0.8901098901098901,
+    "kendall_95_L4": 0.7582417582417582,
+    "top3_hits_95_L4": 3,
+    "spearman_p_L4": 1.999980000199998e-05,
+    "composite_delta_max": {
+      "C1": {
+        "components": [
+          "low_light",
+          "fog"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.042637955731746016,
+          "external_delta_max": 0.02637752202781679
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.047155547849145635,
+          "external_delta_max": 0.03458132381084594
+        }
+      },
+      "C2": {
+        "components": [
+          "low_light",
+          "rain"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.09641524964664241,
+          "external_delta_max": 0.05555326977581579
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.10907176096391294,
+          "external_delta_max": 0.06857096134214183
+        }
+      },
+      "C3": {
+        "components": [
+          "motion_blur",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.13264360988809548,
+          "external_delta_max": 0.32553455813590604
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.1064597056920219,
+          "external_delta_max": 0.2368800300462186
+        }
+      },
+      "C4": {
+        "components": [
+          "fog",
+          "resolution_drop"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.02134431637119262,
+          "external_delta_max": 0.019684050271369324
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.05158974982890596,
+          "external_delta_max": 0.04609618033304774
+        }
+      },
+      "C5": {
+        "components": [
+          "low_light",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.021594895689896428,
+          "external_delta_max": -0.006589329178917247
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.03019694239844313,
+          "external_delta_max": -0.0008834105242000734
+        }
+      },
+      "C6": {
+        "components": [
+          "rain",
+          "motion_blur"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.03919015958389033,
+          "external_delta_max": 0.033714191881229594
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.0313972655332555,
+          "external_delta_max": 0.026221652717409838
+        }
+      },
+      "C7": {
+        "components": [
+          "jpeg_compression",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.022316175592508605,
+          "external_delta_max": 0.10012258734361423
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.01947958584770633,
+          "external_delta_max": 0.09905564127875618
+        }
+      },
+      "C8": {
+        "components": [
+          "low_light",
+          "fog",
+          "gaussian_noise",
+          "resolution_drop"
+        ],
+        "single_level": 1,
+        "mAP50": {
+          "visdrone_delta_max": 0.2868283420425097,
+          "external_delta_max": 0.27367503905320056
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.3386533748596614,
+          "external_delta_max": 0.2977381730274787
+        }
+      }
+    },
+    "f2_delta_max_realizations": {
+      "F2_fog_rain_L2": {
+        "components": [
+          "fog",
+          "rain"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.09510872776361576,
+          "external_delta_max": 0.17999138351752048
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.10492008733437583,
+          "external_delta_max": 0.18193625239640282
+        }
+      },
+      "F2_fog_motion_blur_L2": {
+        "components": [
+          "fog",
+          "motion_blur"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.17170182064108458,
+          "external_delta_max": 0.20422576196788267
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.14737011132971078,
+          "external_delta_max": 0.15421090882379096
+        }
+      },
+      "F2_fog_low_light_L2": {
+        "components": [
+          "fog",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": -0.049500305696183494,
+          "external_delta_max": -0.0939255329224787
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": -0.05658490514400438,
+          "external_delta_max": -0.09973036336987987
+        }
+      },
+      "F2_rain_motion_blur_L2": {
+        "components": [
+          "rain",
+          "motion_blur"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.035717229843061526,
+          "external_delta_max": 0.033714191881229594
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.03130441861850708,
+          "external_delta_max": 0.026221652717409838
+        }
+      },
+      "F2_rain_low_light_L2": {
+        "components": [
+          "rain",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.056221672592026845,
+          "external_delta_max": 0.011708704504102496
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.06266563725620697,
+          "external_delta_max": 0.0210692686756295
+        }
+      },
+      "F2_motion_blur_low_light_L2": {
+        "components": [
+          "motion_blur",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": -0.0057907941525091045,
+          "external_delta_max": -0.02774325894536389
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": -0.007435319370748705,
+          "external_delta_max": -0.019406704755833948
+        }
+      }
+    },
+    "composite_sign_matches": 7,
+    "composite_sign_compared": 8,
+    "composite_sign_zero_pairs": 0,
+    "composite_sign_agreement": 0.875,
+    "composite_95_sign_matches": 7,
+    "composite_95_sign_compared": 8,
+    "composite_95_sign_zero_pairs": 0,
+    "composite_95_sign_agreement": 0.875,
+    "composite_cross_metric_sign_matches": 7,
+    "composite_cross_metric_compared": 8,
+    "composite_cross_metric_zero_pairs": 0,
+    "composite_internal_metric_sign_matches": 8,
+    "composite_internal_metric_compared": 8,
+    "composite_internal_metric_zero_pairs": 0,
+    "composite_external_metric_sign_matches": 8,
+    "composite_external_metric_compared": 8,
+    "composite_external_metric_zero_pairs": 0,
+    "order_effects": {
+      "C1": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.04634214724482916,
+          "external_reverse_minus_forward": 0.06822725494778004
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.02908901743672465,
+          "external_reverse_minus_forward": 0.04767643617049924
+        }
+      },
+      "C2": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.023598796359947716,
+          "external_reverse_minus_forward": 0.0248654893602136
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.014430863213993533,
+          "external_reverse_minus_forward": 0.01686161097327532
+        }
+      },
+      "C3": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.032181980806490526,
+          "external_reverse_minus_forward": 0.1532602838328542
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.015248643783491882,
+          "external_reverse_minus_forward": 0.06916134456719714
+        }
+      },
+      "C4": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": -0.0006365159227222916,
+          "external_reverse_minus_forward": 0.0008029194168148734
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": -0.0003534497427887806,
+          "external_reverse_minus_forward": 0.0012186953554780833
+        }
+      },
+      "C5": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.008635322861039518,
+          "external_reverse_minus_forward": 0.004783642361953555
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.004927355360140384,
+          "external_reverse_minus_forward": 0.0033626352957572547
+        }
+      },
+      "C6": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": -0.0701235459385267,
+          "external_reverse_minus_forward": -0.15982484449471865
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": -0.03715666676407917,
+          "external_reverse_minus_forward": -0.0694386329228682
+        }
+      },
+      "C7": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.010312225177488477,
+          "external_reverse_minus_forward": 0.06684311442271995
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.004326274917660494,
+          "external_reverse_minus_forward": 0.04403121684234862
+        }
+      }
+    },
+    "order_sign_matches": 6,
+    "order_sign_compared": 7,
+    "order_sign_zero_pairs": 0,
+    "order_sign_agreement": 0.8571428571428571,
+    "order_95_sign_matches": 6,
+    "order_95_sign_compared": 7,
+    "order_95_sign_zero_pairs": 0,
+    "order_95_sign_agreement": 0.8571428571428571,
+    "order_cross_metric_sign_matches": 6,
+    "order_cross_metric_compared": 7,
+    "order_cross_metric_zero_pairs": 0,
+    "order_internal_metric_sign_matches": 7,
+    "order_internal_metric_compared": 7,
+    "order_internal_metric_zero_pairs": 0,
+    "order_external_metric_sign_matches": 7,
+    "order_external_metric_compared": 7,
+    "order_external_metric_zero_pairs": 0,
+    "family_RD": {
+      "L2": {
+        "families": [
+          "low_light",
+          "overexposure",
+          "contrast_drop",
+          "motion_blur",
+          "gaussian_blur",
+          "gaussian_noise",
+          "salt_pepper",
+          "fog",
+          "rain",
+          "snow",
+          "lens_flare",
+          "jpeg_compression",
+          "resolution_drop",
+          "color_shift"
+        ],
+        "mAP50": {
+          "visdrone_RD": [
+            0.01812584412777776,
+            0.04706091023559831,
+            0.08250934829884676,
+            0.4002549541919695,
+            0.028781506793480686,
+            0.03915964675387682,
+            0.6785119379442806,
+            0.12055965604072245,
+            0.16814387176264703,
+            0.15614348943270548,
+            0.03368697764964931,
+            0.013681902729660364,
+            0.012462702541651528,
+            0.16129295379041492
+          ],
+          "external_RD": [
+            -0.010988377660163952,
+            0.08333019305240948,
+            0.12090334967776126,
+            0.5985878016510797,
+            0.06271145635241868,
+            0.22059440730426644,
+            0.9956354709094805,
+            0.21651987149045293,
+            0.17708920854652657,
+            0.17435460345889459,
+            0.056164683194263265,
+            0.11530629206994047,
+            0.4887245849236225,
+            0.11878585056492819
+          ]
+        },
+        "mAP50_95": {
+          "visdrone_RD": [
+            0.027207232695775255,
+            0.06040784865280679,
+            0.10684958785243293,
+            0.5247611462646485,
+            0.035313712723802876,
+            0.04904045986503626,
+            0.7250365782046179,
+            0.15191626706631903,
+            0.2056358640136641,
+            0.184121632122983,
+            0.03469985682882645,
+            0.01224884511057687,
+            0.04820672570478429,
+            0.15745634702199474
+          ],
+          "external_RD": [
+            -0.006969796164923966,
+            0.10345188047762599,
+            0.14607363912608567,
+            0.7186525963222802,
+            0.04573376417581481,
+            0.24537289564061723,
+            0.9944214845245478,
+            0.26250764893221495,
+            0.21394055772557322,
+            0.17625918494699847,
+            0.06711167637808274,
+            0.11970456636524551,
+            0.50122431790766,
+            0.12368616885382491
+          ]
+        }
+      },
+      "L4": {
+        "families": [
+          "low_light",
+          "overexposure",
+          "contrast_drop",
+          "motion_blur",
+          "gaussian_blur",
+          "gaussian_noise",
+          "salt_pepper",
+          "fog",
+          "rain",
+          "snow",
+          "lens_flare",
+          "jpeg_compression",
+          "resolution_drop",
+          "color_shift"
+        ],
+        "mAP50": {
+          "visdrone_RD": [
+            0.04427110618879987,
+            0.2892493803453779,
+            0.938581854132691,
+            0.8248589645155388,
+            0.10637730633963258,
+            0.08061675195661995,
+            0.8885425293404066,
+            0.5961126547360622,
+            0.24965662931031574,
+            0.25581249894803854,
+            0.07856259734501181,
+            0.1276996278062249,
+            0.9530440575220791,
+            0.22280780032877484
+          ],
+          "external_RD": [
+            0.00036944655085935347,
+            0.44156700290519896,
+            0.9226251560725073,
+            0.8722520524211047,
+            0.2883524357038528,
+            0.31738938097230357,
+            1.0,
+            0.6399968582792336,
+            0.28896570550205625,
+            0.32588236127830184,
+            0.13419925972283026,
+            0.4047441467170568,
+            0.9943402186874603,
+            0.1884079632909253
+          ]
+        },
+        "mAP50_95": {
+          "visdrone_RD": [
+            0.05745787792120937,
+            0.33741018489287583,
+            0.945202627641975,
+            0.8921022319098671,
+            0.13873862118824543,
+            0.09848974327681906,
+            0.9110402592018093,
+            0.6377878476834627,
+            0.2997296342782406,
+            0.2958448279132478,
+            0.08597653163890996,
+            0.16719506397078152,
+            0.9649833553157486,
+            0.22229703501246428
+          ],
+          "external_RD": [
+            0.010699704987295541,
+            0.4708347031117429,
+            0.935273354837759,
+            0.9313474299461766,
+            0.2830985795099328,
+            0.35073403274128345,
+            1.0,
+            0.6649166628781941,
+            0.3408171660385556,
+            0.34124795912855344,
+            0.16089775524484512,
+            0.4347335654641645,
+            0.9951082763807172,
+            0.183642173127592
+          ]
+        }
+      }
+    },
+    "spearman_q_BH_L2": 0.059239407605923944,
+    "spearman_BH_significant_L2": false,
+    "spearman_q_BH_L4": 6.399936000639994e-05,
+    "spearman_BH_significant_L4": true
+  },
+  {
+    "dataset": "DroneVehicle",
+    "model": "rtdetr_l",
+    "external_clean_mAP50": 0.563572047708866,
+    "external_clean_mAP50_95": 0.36678521374195006,
+    "visdrone_common_clean_mAP50": 0.5494776885367536,
+    "visdrone_common_clean_mAP50_95": 0.39044735218048904,
+    "spearman_L2": 0.7978021978021979,
+    "kendall_L2": 0.6483516483516484,
+    "top3_hits_L2": 2,
+    "spearman_95_L2": 0.8197802197802198,
+    "kendall_95_L2": 0.6703296703296703,
+    "top3_hits_95_L2": 3,
+    "spearman_p_L2": 0.000939990600093999,
+    "spearman_L4": 0.8593406593406593,
+    "kendall_L4": 0.7362637362637363,
+    "top3_hits_L4": 3,
+    "spearman_95_L4": 0.8725274725274725,
+    "kendall_95_L4": 0.7362637362637363,
+    "top3_hits_95_L4": 3,
+    "spearman_p_L4": 0.00021999780002199978,
+    "composite_delta_max": {
+      "C1": {
+        "components": [
+          "low_light",
+          "fog"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.04352389555890951,
+          "external_delta_max": 0.019001843953865824
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.04173436007728383,
+          "external_delta_max": 0.028041993040601315
+        }
+      },
+      "C2": {
+        "components": [
+          "low_light",
+          "rain"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.11116967402454797,
+          "external_delta_max": 0.012352114200631786
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.1213369221692348,
+          "external_delta_max": 0.018638162614530773
+        }
+      },
+      "C3": {
+        "components": [
+          "motion_blur",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.0810935950018844,
+          "external_delta_max": 0.1630236602836428
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.07145436089643942,
+          "external_delta_max": 0.1221727300887413
+        }
+      },
+      "C4": {
+        "components": [
+          "fog",
+          "resolution_drop"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.06528525541584737,
+          "external_delta_max": 0.07244206866859071
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.07030039012831893,
+          "external_delta_max": 0.09643810323474805
+        }
+      },
+      "C5": {
+        "components": [
+          "low_light",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.019510283249800253,
+          "external_delta_max": -0.06030595406529744
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.018701936061806312,
+          "external_delta_max": -0.06286810593961811
+        }
+      },
+      "C6": {
+        "components": [
+          "rain",
+          "motion_blur"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.03794080464952998,
+          "external_delta_max": 0.019224008034911422
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.023664204883864337,
+          "external_delta_max": 0.01533813043490262
+        }
+      },
+      "C7": {
+        "components": [
+          "jpeg_compression",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.03620408541471902,
+          "external_delta_max": 0.053938630221982586
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.036658757703798964,
+          "external_delta_max": 0.05485757289211479
+        }
+      },
+      "C8": {
+        "components": [
+          "low_light",
+          "fog",
+          "gaussian_noise",
+          "resolution_drop"
+        ],
+        "single_level": 1,
+        "mAP50": {
+          "visdrone_delta_max": 0.33537327731359434,
+          "external_delta_max": 0.27360076778747566
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.3750621505901577,
+          "external_delta_max": 0.2943204376254125
+        }
+      }
+    },
+    "f2_delta_max_realizations": {
+      "F2_fog_rain_L2": {
+        "components": [
+          "fog",
+          "rain"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.06757569804277616,
+          "external_delta_max": 0.14459995406792922
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.06915590892788115,
+          "external_delta_max": 0.1626274083786754
+        }
+      },
+      "F2_fog_motion_blur_L2": {
+        "components": [
+          "fog",
+          "motion_blur"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.06721163828846255,
+          "external_delta_max": 0.04210960133726693
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.044137390339982874,
+          "external_delta_max": 0.032321794493167855
+        }
+      },
+      "F2_fog_low_light_L2": {
+        "components": [
+          "fog",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": -0.0025024518620755942,
+          "external_delta_max": -0.013597506350367647
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": -0.012834492539224307,
+          "external_delta_max": -0.018264676075533476
+        }
+      },
+      "F2_rain_motion_blur_L2": {
+        "components": [
+          "rain",
+          "motion_blur"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.03857424440057977,
+          "external_delta_max": 0.019224008034911422
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.026094936288857173,
+          "external_delta_max": 0.01533813043490262
+        }
+      },
+      "F2_rain_low_light_L2": {
+        "components": [
+          "rain",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.05783754353120707,
+          "external_delta_max": -0.021494728933619048
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.06685790489554183,
+          "external_delta_max": -0.01840314053032635
+        }
+      },
+      "F2_motion_blur_low_light_L2": {
+        "components": [
+          "motion_blur",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": -0.008345907175927314,
+          "external_delta_max": -0.0019828194892769213
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.0018612787483869297,
+          "external_delta_max": 0.0012610603073851534
+        }
+      }
+    },
+    "composite_sign_matches": 7,
+    "composite_sign_compared": 8,
+    "composite_sign_zero_pairs": 0,
+    "composite_sign_agreement": 0.875,
+    "composite_95_sign_matches": 7,
+    "composite_95_sign_compared": 8,
+    "composite_95_sign_zero_pairs": 0,
+    "composite_95_sign_agreement": 0.875,
+    "composite_cross_metric_sign_matches": 7,
+    "composite_cross_metric_compared": 8,
+    "composite_cross_metric_zero_pairs": 0,
+    "composite_internal_metric_sign_matches": 8,
+    "composite_internal_metric_compared": 8,
+    "composite_internal_metric_zero_pairs": 0,
+    "composite_external_metric_sign_matches": 8,
+    "composite_external_metric_compared": 8,
+    "composite_external_metric_zero_pairs": 0,
+    "order_effects": {
+      "C1": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.030156862092948655,
+          "external_reverse_minus_forward": 0.018372082604935502
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.018762160778608677,
+          "external_reverse_minus_forward": 0.01698460152943926
+        }
+      },
+      "C2": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.02235027204951484,
+          "external_reverse_minus_forward": 0.01907513469365052
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.014107974747870955,
+          "external_reverse_minus_forward": 0.01358620229126678
+        }
+      },
+      "C3": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.01815186121886131,
+          "external_reverse_minus_forward": 0.06906281122608215
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.0086693971583807,
+          "external_reverse_minus_forward": 0.03400247680792362
+        }
+      },
+      "C4": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": -0.0014755169581533445,
+          "external_reverse_minus_forward": 0.00010079355820341585
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": -0.0010397302602104808,
+          "external_reverse_minus_forward": 0.00014938932950533945
+        }
+      },
+      "C5": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.006127611094308039,
+          "external_reverse_minus_forward": 0.0002357926862605053
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.005172128837654444,
+          "external_reverse_minus_forward": 0.003114542005376031
+        }
+      },
+      "C6": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": -0.05111785518569813,
+          "external_reverse_minus_forward": -0.11354369160392691
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": -0.023889244811964652,
+          "external_reverse_minus_forward": -0.05119724769512409
+        }
+      },
+      "C7": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.013884720864990041,
+          "external_reverse_minus_forward": 0.07253161808716163
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.007840098890621677,
+          "external_reverse_minus_forward": 0.053519195368004646
+        }
+      }
+    },
+    "order_sign_matches": 6,
+    "order_sign_compared": 7,
+    "order_sign_zero_pairs": 0,
+    "order_sign_agreement": 0.8571428571428571,
+    "order_95_sign_matches": 6,
+    "order_95_sign_compared": 7,
+    "order_95_sign_zero_pairs": 0,
+    "order_95_sign_agreement": 0.8571428571428571,
+    "order_cross_metric_sign_matches": 6,
+    "order_cross_metric_compared": 7,
+    "order_cross_metric_zero_pairs": 0,
+    "order_internal_metric_sign_matches": 7,
+    "order_internal_metric_compared": 7,
+    "order_internal_metric_zero_pairs": 0,
+    "order_external_metric_sign_matches": 7,
+    "order_external_metric_compared": 7,
+    "order_external_metric_zero_pairs": 0,
+    "family_RD": {
+      "L2": {
+        "families": [
+          "low_light",
+          "overexposure",
+          "contrast_drop",
+          "motion_blur",
+          "gaussian_blur",
+          "gaussian_noise",
+          "salt_pepper",
+          "fog",
+          "rain",
+          "snow",
+          "lens_flare",
+          "jpeg_compression",
+          "resolution_drop",
+          "color_shift"
+        ],
+        "mAP50": {
+          "visdrone_RD": [
+            0.021427212738861254,
+            0.04783655398898221,
+            0.07355852725199671,
+            0.5063676386184108,
+            0.10464112643161563,
+            0.06053880394261843,
+            0.6968236143879336,
+            0.07283278859250622,
+            0.1263269060972183,
+            0.11188687623510157,
+            0.02941620949127434,
+            0.04582725693818269,
+            0.12558108165821666,
+            0.12245583114156373
+          ],
+          "external_RD": [
+            -0.023610963501575898,
+            0.06938025469704727,
+            0.08953925011410684,
+            0.5844647107249102,
+            0.062117130268577035,
+            0.15318390146211144,
+            0.9603911549731418,
+            0.07785315260381939,
+            0.1232374757743884,
+            0.1532714816554486,
+            0.04697918206380075,
+            0.04347102700005123,
+            0.4603509519165121,
+            0.05889431305508255
+          ]
+        },
+        "mAP50_95": {
+          "visdrone_RD": [
+            0.0256040451558366,
+            0.049894536619310724,
+            0.07708370364185067,
+            0.6134298810023942,
+            0.11271787505168872,
+            0.06943338309138572,
+            0.7374129048658863,
+            0.08169054973006362,
+            0.15907416029345334,
+            0.1346632939014579,
+            0.03314200105419365,
+            0.04616571923320698,
+            0.16480502591631205,
+            0.12056359734060977
+          ],
+          "external_RD": [
+            -0.020081297003117407,
+            0.08821649113214963,
+            0.11064427132609092,
+            0.7047121500636058,
+            0.06347450614073274,
+            0.17628804078605093,
+            0.9645208343156825,
+            0.10779796456923224,
+            0.15279237902228437,
+            0.1659670318575643,
+            0.05729580088397969,
+            0.04356691229437251,
+            0.47762157552784007,
+            0.06736764300282969
+          ]
+        }
+      },
+      "L4": {
+        "families": [
+          "low_light",
+          "overexposure",
+          "contrast_drop",
+          "motion_blur",
+          "gaussian_blur",
+          "gaussian_noise",
+          "salt_pepper",
+          "fog",
+          "rain",
+          "snow",
+          "lens_flare",
+          "jpeg_compression",
+          "resolution_drop",
+          "color_shift"
+        ],
+        "mAP50": {
+          "visdrone_RD": [
+            0.040712817428560547,
+            0.18368479019670642,
+            0.4220606499882753,
+            0.8141521573233922,
+            0.21843445979425571,
+            0.09707996498013526,
+            0.835451993020781,
+            0.32920732945454195,
+            0.21910635390832478,
+            0.20605104861132423,
+            0.07390068737156086,
+            0.19706218903754558,
+            0.9754564579770935,
+            0.17238014438736057
+          ],
+          "external_RD": [
+            -0.02245094682661062,
+            0.2346649605657929,
+            0.4127193570002763,
+            0.8386947552006818,
+            0.23760591638687883,
+            0.23867198363971548,
+            0.9524947259249245,
+            0.3379447044465963,
+            0.19461980216523975,
+            0.24176845556998844,
+            0.12247081170503668,
+            0.3453068077818782,
+            0.9925294664591984,
+            0.14895325739927973
+          ]
+        },
+        "mAP50_95": {
+          "visdrone_RD": [
+            0.047679323971900375,
+            0.20922144819648691,
+            0.4542284301212065,
+            0.8767480534943104,
+            0.23401795853840432,
+            0.11834032728053752,
+            0.8642525134373087,
+            0.36510335001570454,
+            0.27010583062878374,
+            0.2515602869508569,
+            0.08338172781924483,
+            0.24440493117087164,
+            0.9785221546199291,
+            0.17444541032665065
+          ],
+          "external_RD": [
+            -0.012677051869630583,
+            0.2786838106516728,
+            0.46559764602274306,
+            0.9193486755334345,
+            0.2608244909243804,
+            0.26729846283701125,
+            0.9581100106851499,
+            0.387891166127744,
+            0.23643143056354307,
+            0.26923573472631335,
+            0.1426431106674042,
+            0.3929531765949369,
+            0.9942344753956747,
+            0.15343358597996593
+          ]
+        }
+      }
+    },
+    "spearman_q_BH_L2": 0.0013672590546821805,
+    "spearman_BH_significant_L2": true,
+    "spearman_q_BH_L4": 0.00039110720003911073,
+    "spearman_BH_significant_L4": true
+  },
+  {
+    "dataset": "DroneVehicle",
+    "model": "faster_rcnn_r50_fpn_seed42",
+    "external_clean_mAP50": 0.503720545265243,
+    "external_clean_mAP50_95": 0.3003597783717667,
+    "visdrone_common_clean_mAP50": 0.49058493659497343,
+    "visdrone_common_clean_mAP50_95": 0.3259069347843947,
+    "spearman_L2": 0.6703296703296703,
+    "kendall_L2": 0.5604395604395604,
+    "top3_hits_L2": 2,
+    "spearman_95_L2": 0.7626373626373626,
+    "kendall_95_L2": 0.6263736263736264,
+    "top3_hits_95_L2": 2,
+    "spearman_p_L2": 0.010949890501094989,
+    "spearman_L4": 0.8989010989010989,
+    "kendall_L4": 0.7582417582417582,
+    "top3_hits_L4": 2,
+    "spearman_95_L4": 0.9208791208791208,
+    "kendall_95_L4": 0.8021978021978022,
+    "top3_hits_95_L4": 3,
+    "spearman_p_L4": 3.999960000399996e-05,
+    "composite_delta_max": {
+      "C1": {
+        "components": [
+          "low_light",
+          "fog"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.027986378709679183,
+          "external_delta_max": 0.006069026298274355
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.035323361769546036,
+          "external_delta_max": 0.015365695377261707
+        }
+      },
+      "C2": {
+        "components": [
+          "low_light",
+          "rain"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.18719651956690442,
+          "external_delta_max": 0.10681668841182862
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.20118063537621966,
+          "external_delta_max": 0.12844684690456337
+        }
+      },
+      "C3": {
+        "components": [
+          "motion_blur",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.08351038335088234,
+          "external_delta_max": 0.3128884896103421
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.06797425769383958,
+          "external_delta_max": 0.23957997133684827
+        }
+      },
+      "C4": {
+        "components": [
+          "fog",
+          "resolution_drop"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.05986763597957359,
+          "external_delta_max": 0.15782633777405752
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.08532094629809717,
+          "external_delta_max": 0.13442173475570018
+        }
+      },
+      "C5": {
+        "components": [
+          "low_light",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.01977701213695886,
+          "external_delta_max": -0.03918649910610744
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.022191635409281756,
+          "external_delta_max": -0.03756175319227886
+        }
+      },
+      "C6": {
+        "components": [
+          "rain",
+          "motion_blur"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.0616851993882408,
+          "external_delta_max": 0.12339808625638427
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.04658262660007939,
+          "external_delta_max": 0.08413387834176222
+        }
+      },
+      "C7": {
+        "components": [
+          "jpeg_compression",
+          "gaussian_noise"
+        ],
+        "single_level": 2,
+        "mAP50": {
+          "visdrone_delta_max": 0.008379446551629265,
+          "external_delta_max": 0.07982562832012477
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.006964857862171124,
+          "external_delta_max": 0.07646612413984782
+        }
+      },
+      "C8": {
+        "components": [
+          "low_light",
+          "fog",
+          "gaussian_noise",
+          "resolution_drop"
+        ],
+        "single_level": 1,
+        "mAP50": {
+          "visdrone_delta_max": 0.3816708026655243,
+          "external_delta_max": 0.22740913010174402
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.4287940807228807,
+          "external_delta_max": 0.22401666387965619
+        }
+      }
+    },
+    "f2_delta_max_realizations": {
+      "F2_fog_rain_L2": {
+        "components": [
+          "fog",
+          "rain"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": -0.10470472605033981,
+          "external_delta_max": 0.10224009194691247
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": -0.12480734720253389,
+          "external_delta_max": 0.0747182673206902
+        }
+      },
+      "F2_fog_motion_blur_L2": {
+        "components": [
+          "fog",
+          "motion_blur"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.12095826822987965,
+          "external_delta_max": 0.23834982665458548
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.08547785708002842,
+          "external_delta_max": 0.17406301226667742
+        }
+      },
+      "F2_fog_low_light_L2": {
+        "components": [
+          "fog",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": -0.05795602477351205,
+          "external_delta_max": -0.11238902667187456
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": -0.05786051674982644,
+          "external_delta_max": -0.1098447286116894
+        }
+      },
+      "F2_rain_motion_blur_L2": {
+        "components": [
+          "rain",
+          "motion_blur"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.04868056737986248,
+          "external_delta_max": 0.12339808625638427
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.042090309564563055,
+          "external_delta_max": 0.08413387834176222
+        }
+      },
+      "F2_rain_low_light_L2": {
+        "components": [
+          "rain",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.08810984288815621,
+          "external_delta_max": 0.024787821406807242
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.09820955992348157,
+          "external_delta_max": 0.03857034234264378
+        }
+      },
+      "F2_motion_blur_low_light_L2": {
+        "components": [
+          "motion_blur",
+          "low_light"
+        ],
+        "mAP50": {
+          "visdrone_delta_max": 0.0005292100888922846,
+          "external_delta_max": -0.015433946967952639
+        },
+        "mAP50_95": {
+          "visdrone_delta_max": 0.018402129522711586,
+          "external_delta_max": 0.0002968860534605655
+        }
+      }
+    },
+    "composite_sign_matches": 7,
+    "composite_sign_compared": 8,
+    "composite_sign_zero_pairs": 0,
+    "composite_sign_agreement": 0.875,
+    "composite_95_sign_matches": 7,
+    "composite_95_sign_compared": 8,
+    "composite_95_sign_zero_pairs": 0,
+    "composite_95_sign_agreement": 0.875,
+    "composite_cross_metric_sign_matches": 7,
+    "composite_cross_metric_compared": 8,
+    "composite_cross_metric_zero_pairs": 0,
+    "composite_internal_metric_sign_matches": 8,
+    "composite_internal_metric_compared": 8,
+    "composite_internal_metric_zero_pairs": 0,
+    "composite_external_metric_sign_matches": 8,
+    "composite_external_metric_compared": 8,
+    "composite_external_metric_zero_pairs": 0,
+    "order_effects": {
+      "C1": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.042501774309164575,
+          "external_reverse_minus_forward": 0.05966975503318245
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.024545453138847206,
+          "external_reverse_minus_forward": 0.037608175199156296
+        }
+      },
+      "C2": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.0334062754695362,
+          "external_reverse_minus_forward": 0.04131962561525948
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.019330376929585474,
+          "external_reverse_minus_forward": 0.02699528699104725
+        }
+      },
+      "C3": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.027460596862397657,
+          "external_reverse_minus_forward": 0.13814717719037004
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.011749149409430594,
+          "external_reverse_minus_forward": 0.06320025109013086
+        }
+      },
+      "C4": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.00020768442042340407,
+          "external_reverse_minus_forward": 1.958332359436321e-05
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": -0.00021047341270882813,
+          "external_reverse_minus_forward": 0.0001341148792344815
+        }
+      },
+      "C5": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.003998678948851975,
+          "external_reverse_minus_forward": -0.0012762389854467648
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.0019509256657194163,
+          "external_reverse_minus_forward": 0.0005479935335664377
+        }
+      },
+      "C6": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": -0.07470911775092652,
+          "external_reverse_minus_forward": -0.12616637713168094
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": -0.0419956290312374,
+          "external_reverse_minus_forward": -0.05972545138462938
+        }
+      },
+      "C7": {
+        "mAP50": {
+          "visdrone_reverse_minus_forward": 0.014587426133285175,
+          "external_reverse_minus_forward": 0.029184330153822602
+        },
+        "mAP50_95": {
+          "visdrone_reverse_minus_forward": 0.008618168693950018,
+          "external_reverse_minus_forward": 0.024750697486398132
+        }
+      }
+    },
+    "order_sign_matches": 6,
+    "order_sign_compared": 7,
+    "order_sign_zero_pairs": 0,
+    "order_sign_agreement": 0.8571428571428571,
+    "order_95_sign_matches": 6,
+    "order_95_sign_compared": 7,
+    "order_95_sign_zero_pairs": 0,
+    "order_95_sign_agreement": 0.8571428571428571,
+    "order_cross_metric_sign_matches": 5,
+    "order_cross_metric_compared": 7,
+    "order_cross_metric_zero_pairs": 0,
+    "order_internal_metric_sign_matches": 6,
+    "order_internal_metric_compared": 7,
+    "order_internal_metric_zero_pairs": 0,
+    "order_external_metric_sign_matches": 6,
+    "order_external_metric_compared": 7,
+    "order_external_metric_zero_pairs": 0,
+    "family_RD": {
+      "L2": {
+        "families": [
+          "low_light",
+          "overexposure",
+          "contrast_drop",
+          "motion_blur",
+          "gaussian_blur",
+          "gaussian_noise",
+          "salt_pepper",
+          "fog",
+          "rain",
+          "snow",
+          "lens_flare",
+          "jpeg_compression",
+          "resolution_drop",
+          "color_shift"
+        ],
+        "mAP50": {
+          "visdrone_RD": [
+            0.016511803565283853,
+            0.05538866112025158,
+            0.07310305619704006,
+            0.502635140255085,
+            0.12610063002211494,
+            0.028459160563764668,
+            0.60354840082036,
+            0.11942529893486939,
+            0.35623393012754934,
+            0.25264303327916204,
+            0.04444264310134269,
+            0.0038617778218818974,
+            0.03505378004568441,
+            0.021376891237324922
+          ],
+          "external_RD": [
+            -0.02752360968701325,
+            0.10354780160064975,
+            0.11266835777256065,
+            0.5500142029610338,
+            0.06294819668878392,
+            0.17054004273148796,
+            0.764013764117032,
+            0.21840877618179666,
+            0.2644839976849715,
+            0.1487116414789175,
+            0.058079326082490265,
+            0.09101528986664327,
+            0.5200374348775143,
+            0.019279392782420926
+          ]
+        },
+        "mAP50_95": {
+          "visdrone_RD": [
+            0.01881269972679272,
+            0.05769569944471839,
+            0.07612888935560623,
+            0.580560239521945,
+            0.1427228066458205,
+            0.050125045438798844,
+            0.6511991797090083,
+            0.129811951399537,
+            0.4111898242587204,
+            0.2894307645356516,
+            0.04227145120914932,
+            0.00831701368807402,
+            0.06900086701930568,
+            0.023906815815657664
+          ],
+          "external_RD": [
+            -0.02773050549404653,
+            0.10482065563156005,
+            0.11120020544332086,
+            0.6636056537024305,
+            0.06344988783276666,
+            0.19618960728275164,
+            0.7949288332144373,
+            0.22620501734321297,
+            0.30397218893947725,
+            0.15947840892486306,
+            0.06192908482413624,
+            0.0811553493550613,
+            0.5576026604370937,
+            0.01757784967990105
+          ]
+        }
+      },
+      "L4": {
+        "families": [
+          "low_light",
+          "overexposure",
+          "contrast_drop",
+          "motion_blur",
+          "gaussian_blur",
+          "gaussian_noise",
+          "salt_pepper",
+          "fog",
+          "rain",
+          "snow",
+          "lens_flare",
+          "jpeg_compression",
+          "resolution_drop",
+          "color_shift"
+        ],
+        "mAP50": {
+          "visdrone_RD": [
+            0.03716504554266672,
+            0.3369730569124385,
+            0.8217363643492251,
+            0.7836843489214997,
+            0.22415491792397385,
+            0.04855420246474557,
+            0.8180133886095348,
+            0.68819014099981,
+            0.47392675704354637,
+            0.4058333721983071,
+            0.09562648230714406,
+            0.08527401764615267,
+            0.9697792015360105,
+            0.025610598849054925
+          ],
+          "external_RD": [
+            -0.032645159392459475,
+            0.5435373585596813,
+            0.8318769100586861,
+            0.868356124664329,
+            0.2461553472624145,
+            0.23650877417001887,
+            0.9551279630636685,
+            0.7643469437850288,
+            0.4529276869127782,
+            0.23760886878175214,
+            0.15542588918642103,
+            0.4612950120044439,
+            0.9999481430454308,
+            0.04423209366049332
+          ]
+        },
+        "mAP50_95": {
+          "visdrone_RD": [
+            0.04741817539643277,
+            0.36306736682513513,
+            0.8178346198177247,
+            0.8512046304209433,
+            0.25656477198290895,
+            0.07286684423951485,
+            0.8351558514259951,
+            0.6958771080411471,
+            0.5481044057029165,
+            0.45610072751783665,
+            0.10233348921271229,
+            0.1089940275958786,
+            0.9736837715811776,
+            0.03012933168663469
+          ],
+          "external_RD": [
+            -0.033545405763059914,
+            0.5464089138793231,
+            0.8213087929665445,
+            0.9326003369674416,
+            0.24848745745989262,
+            0.26906292545856936,
+            0.9655015056877909,
+            0.7595993749389998,
+            0.4994760986636032,
+            0.26485451089657913,
+            0.1665634580259385,
+            0.47637761438392184,
+            0.999957332858603,
+            0.0477318616871966
+          ]
+        }
+      }
+    },
+    "spearman_q_BH_L2": 0.013476788309039986,
+    "spearman_BH_significant_L2": true,
+    "spearman_q_BH_L4": 9.142765715199992e-05,
+    "spearman_BH_significant_L4": true
+  }
+]

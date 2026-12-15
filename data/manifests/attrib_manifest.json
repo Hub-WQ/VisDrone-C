@@ -1,0 +1,111 @@
+{
+  "calibration": {
+    "method": "非参数逐通道 LUT（clean->low_light_L{level} 中位数拟合 + 留出验证）",
+    "n_fit_images": 12,
+    "n_val_images": 5,
+    "levels": {
+      "1": {
+        "recon_mae": null,
+        "lut_mean": 106.94791666666667
+      },
+      "2": {
+        "recon_mae": null,
+        "lut_mean": 99.63541666666667
+      },
+      "3": {
+        "recon_mae": null,
+        "lut_mean": 93.21223958333333
+      }
+    }
+  },
+  "conditions": [
+    {
+      "condition": "LL2_R1",
+      "source": "rain_L1",
+      "low_light_level": 2,
+      "n_images": 548,
+      "mean_pixel_ratio": 0.6839118219625159,
+      "status": "ok"
+    },
+    {
+      "condition": "LL2_R2",
+      "source": "rain_L2",
+      "low_light_level": 2,
+      "n_images": 548,
+      "mean_pixel_ratio": 0.6914312694351789,
+      "status": "ok"
+    },
+    {
+      "condition": "LL2_R3",
+      "source": "rain_L3",
+      "low_light_level": 2,
+      "n_images": 548,
+      "mean_pixel_ratio": 0.6983608961695331,
+      "status": "ok"
+    },
+    {
+      "condition": "LL1_R2",
+      "source": "rain_L2",
+      "low_light_level": 1,
+      "n_images": 548,
+      "mean_pixel_ratio": 0.769789717855916,
+      "status": "ok"
+    },
+    {
+      "condition": "LL3_R2",
+      "source": "rain_L2",
+      "low_light_level": 3,
+      "n_images": 548,
+      "mean_pixel_ratio": 0.6244899016393948,
+      "status": "ok"
+    },
+    {
+      "condition": "LL2_F1",
+      "source": "fog_L1",
+      "low_light_level": 2,
+      "n_images": 548,
+      "mean_pixel_ratio": 0.7889130208814459,
+      "status": "ok"
+    },
+    {
+      "condition": "LL2_F2",
+      "source": "fog_L2",
+      "low_light_level": 2,
+      "n_images": 548,
+      "mean_pixel_ratio": 0.8591878353713921,
+      "status": "ok"
+    },
+    {
+      "condition": "LL2_F3",
+      "source": "fog_L3",
+      "low_light_level": 2,
+      "n_images": 548,
+      "mean_pixel_ratio": 0.928577565613177,
+      "status": "ok"
+    },
+    {
+      "condition": "LL2_N1",
+      "source": "gaussian_noise_L1",
+      "low_light_level": 2,
+      "n_images": 548,
+      "mean_pixel_ratio": 0.6665146576270174,
+      "status": "ok"
+    },
+    {
+      "condition": "LL2_N2",
+      "source": "gaussian_noise_L2",
+      "low_light_level": 2,
+      "n_images": 548,
+      "mean_pixel_ratio": 0.6668523233865852,
+      "status": "ok"
+    },
+    {
+      "condition": "LL2_N3",
+      "source": "gaussian_noise_L3",
+      "low_light_level": 2,
+      "n_images": 548,
+      "mean_pixel_ratio": 0.6671540877658139,
+      "status": "ok"
+    }
+  ]
+}

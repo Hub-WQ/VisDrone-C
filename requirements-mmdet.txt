@@ -1,0 +1,4 @@
+# Install mmcv==2.2.0 from the OpenMMLab wheel index matching your
+# PyTorch/CUDA version before installing this file.
+mmengine==0.10.7
+mmdet==3.3.0

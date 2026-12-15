@@ -1,0 +1,268 @@
+{
+  "status": "complete",
+  "estimator": "pycocotools point + paired video-block FastEval intervals",
+  "resampling": "same video-block draws across lowlightn/C2n/revn",
+  "draws": 10000,
+  "seed": 42,
+  "multiplicity": "BH and Holm over 12 model tests in the requested family",
+  "pooled_model_mean_effect_mAP50": -0.024769663080052507,
+  "pooled_ci95": [
+    -0.02805473827056757,
+    -0.021838752699254872
+  ],
+  "pooled_p_two_sided_empirical": 0.00019998000199980003,
+  "models": [
+    {
+      "model": "faster_rcnn_r50_fpn_seed123",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "point_C2n_minus_reverse_mAP50": -0.03730170093421303,
+      "ci95": [
+        -0.04265164498614232,
+        -0.03166943948871061
+      ],
+      "p_two_sided_empirical": 0.00019998000199980003,
+      "bias_pycoco_minus_fast": {
+        "lowlightn_L2": -0.021790866778306106,
+        "C2n_L2": -0.018824974698675,
+        "revn_L2": -0.019553187637827207
+      },
+      "fast_selfcheck_maxdiff": 0.0,
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "faster_rcnn_r50_fpn_seed42",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "point_C2n_minus_reverse_mAP50": -0.03756262912788619,
+      "ci95": [
+        -0.04352933412630278,
+        -0.031412417099407446
+      ],
+      "p_two_sided_empirical": 0.00019998000199980003,
+      "bias_pycoco_minus_fast": {
+        "lowlightn_L2": -0.022003008976234195,
+        "C2n_L2": -0.019148382828851396,
+        "revn_L2": -0.019918087983411964
+      },
+      "fast_selfcheck_maxdiff": 1.4237548917606091e-08,
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "faster_rcnn_r50_fpn_seed456",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "point_C2n_minus_reverse_mAP50": -0.03586158967385489,
+      "ci95": [
+        -0.041800932267593995,
+        -0.030640142848896885
+      ],
+      "p_two_sided_empirical": 0.00019998000199980003,
+      "bias_pycoco_minus_fast": {
+        "lowlightn_L2": -0.02227950449196958,
+        "C2n_L2": -0.02003952461006056,
+        "revn_L2": -0.020454646015988287
+      },
+      "fast_selfcheck_maxdiff": 1.8508725542210058e-06,
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "rtdetr_l",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "point_C2n_minus_reverse_mAP50": -0.01606618185161235,
+      "ci95": [
+        -0.021259116041272473,
+        -0.012657279312010302
+      ],
+      "p_two_sided_empirical": 0.00019998000199980003,
+      "bias_pycoco_minus_fast": {
+        "lowlightn_L2": -0.034287200611323565,
+        "C2n_L2": -0.03532195055851134,
+        "revn_L2": -0.03501549870189885
+      },
+      "fast_selfcheck_maxdiff": 7.23239041993673e-05,
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "rtdetr_l_seed123",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "point_C2n_minus_reverse_mAP50": -0.016984480199009833,
+      "ci95": [
+        -0.02111792240315477,
+        -0.012247245455448
+      ],
+      "p_two_sided_empirical": 0.00019998000199980003,
+      "bias_pycoco_minus_fast": {
+        "lowlightn_L2": -0.03937746401266057,
+        "C2n_L2": -0.03531915932738927,
+        "revn_L2": -0.03572657622019049
+      },
+      "fast_selfcheck_maxdiff": 5.684725970200866e-05,
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "rtdetr_l_seed456",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "point_C2n_minus_reverse_mAP50": -0.02159822417121715,
+      "ci95": [
+        -0.027509410468328457,
+        -0.016387592361961814
+      ],
+      "p_two_sided_empirical": 0.00019998000199980003,
+      "bias_pycoco_minus_fast": {
+        "lowlightn_L2": -0.036091171860726634,
+        "C2n_L2": -0.03220043132545147,
+        "revn_L2": -0.03295512561842506
+      },
+      "fast_selfcheck_maxdiff": 5.3786974486158545e-05,
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "yolo11n",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "point_C2n_minus_reverse_mAP50": -0.018953953407813806,
+      "ci95": [
+        -0.022757612668162425,
+        -0.01619818246406822
+      ],
+      "p_two_sided_empirical": 0.00019998000199980003,
+      "bias_pycoco_minus_fast": {
+        "lowlightn_L2": -0.021511641465035702,
+        "C2n_L2": -0.028163432059803234,
+        "revn_L2": -0.025595671566907396
+      },
+      "fast_selfcheck_maxdiff": 0.00010637394583745685,
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "yolo11n_seed123",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "point_C2n_minus_reverse_mAP50": -0.021155764397916638,
+      "ci95": [
+        -0.02531411013127223,
+        -0.01730758357497064
+      ],
+      "p_two_sided_empirical": 0.00019998000199980003,
+      "bias_pycoco_minus_fast": {
+        "lowlightn_L2": -0.021060430091960403,
+        "C2n_L2": -0.025396016150858985,
+        "revn_L2": -0.023823531090376382
+      },
+      "fast_selfcheck_maxdiff": 8.097349028296508e-05,
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "yolo11n_seed456",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "point_C2n_minus_reverse_mAP50": -0.01974807926516045,
+      "ci95": [
+        -0.023892437549529955,
+        -0.016314017147545115
+      ],
+      "p_two_sided_empirical": 0.00019998000199980003,
+      "bias_pycoco_minus_fast": {
+        "lowlightn_L2": -0.02100400949213016,
+        "C2n_L2": -0.025314696520355867,
+        "revn_L2": -0.02326978820288189
+      },
+      "fast_selfcheck_maxdiff": 0.00011573231179229371,
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "yolo11s_seed123",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "point_C2n_minus_reverse_mAP50": -0.028427585223310875,
+      "ci95": [
+        -0.03401167744247347,
+        -0.02404193445947224
+      ],
+      "p_two_sided_empirical": 0.00019998000199980003,
+      "bias_pycoco_minus_fast": {
+        "lowlightn_L2": -0.02171237662315889,
+        "C2n_L2": -0.024713952064427613,
+        "revn_L2": -0.02366050269854328
+      },
+      "fast_selfcheck_maxdiff": 0.00013738241338118184,
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "yolo11s_seed42",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "point_C2n_minus_reverse_mAP50": -0.0220516821004679,
+      "ci95": [
+        -0.026408994507131547,
+        -0.01800025559189247
+      ],
+      "p_two_sided_empirical": 0.00019998000199980003,
+      "bias_pycoco_minus_fast": {
+        "lowlightn_L2": -0.022251827495799625,
+        "C2n_L2": -0.024051127698153846,
+        "revn_L2": -0.02328310996723204
+      },
+      "fast_selfcheck_maxdiff": 0.00012261437847005396,
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    },
+    {
+      "model": "yolo11s_seed456",
+      "n_images": 548,
+      "n_blocks": 76,
+      "draws": 10000,
+      "seed": 42,
+      "point_C2n_minus_reverse_mAP50": -0.02152408660816693,
+      "ci95": [
+        -0.025180459724209184,
+        -0.01850451673810173
+      ],
+      "p_two_sided_empirical": 0.00019998000199980003,
+      "bias_pycoco_minus_fast": {
+        "lowlightn_L2": -0.02135503548227441,
+        "C2n_L2": -0.021988974928371235,
+        "revn_L2": -0.021059313035718064
+      },
+      "fast_selfcheck_maxdiff": 9.902517045889958e-05,
+      "q_BH_model_family": 0.00019998000199980003,
+      "p_holm_model_family": 0.0023997600239976003
+    }
+  ]
+}

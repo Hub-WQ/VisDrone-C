@@ -1,0 +1,122 @@
+{
+  "status": "complete",
+  "datasets": {
+    "UAVDT": {
+      "status": "complete",
+      "n_records": 216,
+      "n_unique_plain_sha": 204,
+      "n_duplicate_groups": 12,
+      "expected_duplicate_groups": [
+        [
+          "faster_rcnn_r50_fpn_seed42_C1R_L2.json",
+          "faster_rcnn_r50_fpn_seed42_F2_fog_low_light_L2.json"
+        ],
+        [
+          "faster_rcnn_r50_fpn_seed42_C2R_L2.json",
+          "faster_rcnn_r50_fpn_seed42_F2_rain_low_light_L2.json"
+        ],
+        [
+          "faster_rcnn_r50_fpn_seed42_C6_L2.json",
+          "faster_rcnn_r50_fpn_seed42_F2_rain_motion_blur_L2.json"
+        ],
+        [
+          "rtdetr_l_C1R_L2.json",
+          "rtdetr_l_F2_fog_low_light_L2.json"
+        ],
+        [
+          "rtdetr_l_C2R_L2.json",
+          "rtdetr_l_F2_rain_low_light_L2.json"
+        ],
+        [
+          "rtdetr_l_C6_L2.json",
+          "rtdetr_l_F2_rain_motion_blur_L2.json"
+        ],
+        [
+          "yolo11n_C1R_L2.json",
+          "yolo11n_F2_fog_low_light_L2.json"
+        ],
+        [
+          "yolo11n_C2R_L2.json",
+          "yolo11n_F2_rain_low_light_L2.json"
+        ],
+        [
+          "yolo11n_C6_L2.json",
+          "yolo11n_F2_rain_motion_blur_L2.json"
+        ],
+        [
+          "yolo11s_seed42_C1R_L2.json",
+          "yolo11s_seed42_F2_fog_low_light_L2.json"
+        ],
+        [
+          "yolo11s_seed42_C2R_L2.json",
+          "yolo11s_seed42_F2_rain_low_light_L2.json"
+        ],
+        [
+          "yolo11s_seed42_C6_L2.json",
+          "yolo11s_seed42_F2_rain_motion_blur_L2.json"
+        ]
+      ],
+      "unexpected_duplicate_groups": [],
+      "missing_expected_duplicate_groups": []
+    },
+    "DroneVehicle": {
+      "status": "complete",
+      "n_records": 216,
+      "n_unique_plain_sha": 204,
+      "n_duplicate_groups": 12,
+      "expected_duplicate_groups": [
+        [
+          "faster_rcnn_r50_fpn_seed42_C1R_L2.json",
+          "faster_rcnn_r50_fpn_seed42_F2_fog_low_light_L2.json"
+        ],
+        [
+          "faster_rcnn_r50_fpn_seed42_C2R_L2.json",
+          "faster_rcnn_r50_fpn_seed42_F2_rain_low_light_L2.json"
+        ],
+        [
+          "faster_rcnn_r50_fpn_seed42_C6_L2.json",
+          "faster_rcnn_r50_fpn_seed42_F2_rain_motion_blur_L2.json"
+        ],
+        [
+          "rtdetr_l_C1R_L2.json",
+          "rtdetr_l_F2_fog_low_light_L2.json"
+        ],
+        [
+          "rtdetr_l_C2R_L2.json",
+          "rtdetr_l_F2_rain_low_light_L2.json"
+        ],
+        [
+          "rtdetr_l_C6_L2.json",
+          "rtdetr_l_F2_rain_motion_blur_L2.json"
+        ],
+        [
+          "yolo11n_C1R_L2.json",
+          "yolo11n_F2_fog_low_light_L2.json"
+        ],
+        [
+          "yolo11n_C2R_L2.json",
+          "yolo11n_F2_rain_low_light_L2.json"
+        ],
+        [
+          "yolo11n_C6_L2.json",
+          "yolo11n_F2_rain_motion_blur_L2.json"
+        ],
+        [
+          "yolo11s_seed42_C1R_L2.json",
+          "yolo11s_seed42_F2_fog_low_light_L2.json"
+        ],
+        [
+          "yolo11s_seed42_C2R_L2.json",
+          "yolo11s_seed42_F2_rain_low_light_L2.json"
+        ],
+        [
+          "yolo11s_seed42_C6_L2.json",
+          "yolo11s_seed42_F2_rain_motion_blur_L2.json"
+        ]
+      ],
+      "unexpected_duplicate_groups": [],
+      "missing_expected_duplicate_groups": []
+    }
+  },
+  "failures": []
+}

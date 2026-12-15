@@ -1,0 +1,171 @@
+# ============================================================
+# 14 种单一退化 × 5 强度 + 8 种组合退化 × 3 强度 = 94 条件
+# ============================================================
+
+# 单一退化：Level 0-4 参数（线性插值）
+single_corruptions:
+  # ---- 光度类 ----
+  low_light:
+    name: "低光照"
+    category: "photometric"
+    scene: "夜间/阴影"
+    params:
+      brightness: [-0.2, -0.375, -0.55, -0.725, -0.9]  # gamma 调整系数
+
+  overexposure:
+    name: "过曝"
+    category: "photometric"
+    scene: "逆光/反光"
+    params:
+      brightness: [0.2, 0.4, 0.6, 0.8, 1.0]
+
+  contrast_drop:
+    name: "对比度下降"
+    category: "photometric"
+    scene: "雾霾灰蒙蒙"
+    params:
+      contrast: [0.8, 0.6, 0.4, 0.2, 0.05]  # alpha = 1 - |contrast|, 范围 0.05~0.8
+
+  # ---- 模糊类 ----
+  motion_blur:
+    name: "运动模糊"
+    category: "blur"
+    scene: "高速机动"
+    params:
+      blur_limit: [5, 11, 17, 23, 31]  # 必须为奇数
+
+  gaussian_blur:
+    name: "高斯模糊"
+    category: "blur"
+    scene: "对焦不准"
+    params:
+      blur_limit: [3, 5, 7, 9, 11]  # 必须为奇数
+
+  # ---- 噪声类 ----
+  gaussian_noise:
+    name: "高斯噪声"
+    category: "noise"
+    scene: "低光读出噪声"
+    params:
+      var_limit: [10, 37.5, 65, 92.5, 120]  # 方差范围 (var, var)
+
+  salt_pepper:
+    name: "椒盐噪声"
+    category: "noise"
+    scene: "传感器坏点"
+    params:
+      p: [0.01, 0.0575, 0.105, 0.1525, 0.2]  # 噪声像素比例
+
+  # ---- 气象类 ----
+  fog:
+    name: "雾"
+    category: "weather"
+    scene: "雾天/霾"
+    params:
+      fog_coef: [0.2, 0.4, 0.6, 0.8, 0.9]  # 雾浓度 0~1
+
+  rain:
+    name: "雨"
+    category: "weather"
+    scene: "雨天"
+    params:
+      drop_length: [5, 11.25, 17.5, 23.75, 30]  # 雨滴长度
+      drop_width: 1
+      rain_type: "drizzle"  # drizzle/heavy/torrential
+
+  snow:
+    name: "雪"
+    category: "weather"
+    scene: "雪天"
+    params:
+      snow_point: [0.1, 0.25, 0.4, 0.55, 0.7]  # 雪点亮度阈值
+
+  lens_flare:
+    name: "镜头眩光"
+    category: "weather"
+    scene: "阳光直射"
+    params:
+      src_radius: [50, 112.5, 175, 237.5, 300]  # 光源半径
+
+  # ---- 数字类 ----
+  jpeg_compression:
+    name: "JPEG压缩"
+    category: "digital"
+    scene: "图传带宽受限"
+    params:
+      quality: [80, 62.5, 45, 27.5, 10]  # 质量 10~80
+
+  resolution_drop:
+    name: "分辨率下降"
+    category: "digital"
+    scene: "远距离小目标"
+    params:
+      scale: [0.8, 0.625, 0.45, 0.275, 0.1]  # 下采样比例
+
+  color_shift:
+    name: "色彩偏移"
+    category: "digital"
+    scene: "白平衡错误"
+    params:
+      hue_shift: [10, 27.5, 45, 62.5, 80]  # 色相偏移度
+
+# 组合退化：C1-C8，强度 L1/L2/L3 对应单一退化 Level 1/2/3（索引 1/2/3）
+composite_corruptions:
+  C1:
+    name: "夜间雾天"
+    components: ["low_light", "fog"]
+    scene: "夜间雾天飞行"
+    levels: [1, 2, 3]  # L1/L2/L3
+    exploratory: false
+
+  C2:
+    name: "雨夜"
+    components: ["low_light", "rain"]
+    scene: "夜间降雨"
+    levels: [1, 2, 3]
+    exploratory: false
+
+  C3:
+    name: "高速模糊+噪声"
+    components: ["motion_blur", "gaussian_noise"]
+    scene: "高速机动时传感器噪声"
+    levels: [1, 2, 3]
+    exploratory: false
+
+  C4:
+    name: "雾+低分辨率"
+    components: ["fog", "resolution_drop"]
+    scene: "雾天远距离目标"
+    levels: [1, 2, 3]
+    exploratory: false
+
+  C5:
+    name: "低光+噪声"
+    components: ["low_light", "gaussian_noise"]
+    scene: "夜间低信噪比"
+    levels: [1, 2, 3]
+    exploratory: false
+
+  C6:
+    name: "雨+模糊"
+    components: ["rain", "motion_blur"]
+    scene: "雨天高速飞行"
+    levels: [1, 2, 3]
+    exploratory: false
+
+  C7:
+    name: "压缩+噪声"
+    components: ["jpeg_compression", "gaussian_noise"]
+    scene: "低带宽图传+弱信号"
+    levels: [1, 2, 3]
+    exploratory: false
+
+  C8:
+    name: "极端全组合（探索性）"
+    components: ["low_light", "fog", "gaussian_noise", "resolution_drop"]
+    scene: "极端恶劣环境"
+    levels: [0, 1, 2]  # L0.5/L1/L1.5 降额，映射到 Level 0/1/2
+    exploratory: true
+
+# 随机种子：每个退化条件一个固定种子，确保可复现
+seed_base: 42

@@ -1,0 +1,5 @@
+condition,role,components,component_severity,application_order
+low_light_L1,composite_anchor,low_light,1,
+fog_L1,composite_anchor,fog,1,
+gaussian_noise_L1,composite_anchor,gaussian_noise,1,
+resolution_drop_L1,composite_anchor,resolution_drop,1,

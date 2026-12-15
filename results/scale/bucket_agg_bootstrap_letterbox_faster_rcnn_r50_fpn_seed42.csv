@@ -1,0 +1,4 @@
+model,bucket,n_composites,mean_point,median_point,ci_lo,ci_hi,p_mean_gt_0,n_superadditive_point
+faster_rcnn_r50_fpn_seed42,small,42,0.063539,0.048975,0.060125,0.066961,0.000999,37
+faster_rcnn_r50_fpn_seed42,medium,42,0.057042,0.025263,0.044092,0.068364,0.000999,31
+faster_rcnn_r50_fpn_seed42,large,42,0.04406,0.043703,0.00497,0.0751,0.014985,26

@@ -1,0 +1,4 @@
+model,bucket,n_composites,mean_point,median_point,ci_lo,ci_hi,p_mean_gt_0,n_superadditive_point
+yolo11n,small,42,0.046889,0.035766,0.043152,0.050637,0.000999,32
+yolo11n,medium,42,0.07922,0.054513,0.065547,0.088516,0.000999,35
+yolo11n,large,42,0.05882,0.04385,-0.01917,0.11437,0.066933,28

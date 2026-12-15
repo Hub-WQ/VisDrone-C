@@ -1,0 +1,258 @@
+{
+  "status": "complete",
+  "estimator": "pycocotools point estimate with validated block-bootstrap AP50 surrogate",
+  "draws": 10000,
+  "seed": 42,
+  "block_scheme": "equal_block",
+  "multiplicity": "Benjamini-Hochberg over 16 model x dataset x severity rank tests",
+  "rows": [
+    {
+      "dataset": "DroneVehicle",
+      "model": "faster_rcnn_r50_fpn_seed42",
+      "n_blocks": 78,
+      "draws": 10000,
+      "seed": 42,
+      "block_scheme": "equal_block",
+      "max_full_sample_ap50_surrogate_diff": 1.1102230246251565e-16,
+      "results": {
+        "L2": {
+          "spearman_point": 0.6703296703296703,
+          "spearman_permutation_p_100k": 0.010949890501094989,
+          "spearman_ci95": [
+            0.6131868131868132,
+            0.7098901098901099
+          ],
+          "p_one_sided_boot": 9.999000099990002e-05,
+          "q_BH_16_permutation": 0.013476788309039986
+        },
+        "L4": {
+          "spearman_point": 0.8989010989010989,
+          "spearman_permutation_p_100k": 3.999960000399996e-05,
+          "spearman_ci95": [
+            0.8725274725274725,
+            0.9208791208791208
+          ],
+          "p_one_sided_boot": 9.999000099990002e-05,
+          "q_BH_16_permutation": 9.142765715199992e-05
+        }
+      }
+    },
+    {
+      "dataset": "DroneVehicle",
+      "model": "rtdetr_l",
+      "n_blocks": 78,
+      "draws": 10000,
+      "seed": 42,
+      "block_scheme": "equal_block",
+      "max_full_sample_ap50_surrogate_diff": 4.437474332430469e-08,
+      "results": {
+        "L2": {
+          "spearman_point": 0.7978021978021979,
+          "spearman_permutation_p_100k": 0.000939990600093999,
+          "spearman_ci95": [
+            0.6923076923076923,
+            0.8725274725274725
+          ],
+          "p_one_sided_boot": 9.999000099990002e-05,
+          "q_BH_16_permutation": 0.0013672590546821805
+        },
+        "L4": {
+          "spearman_point": 0.8593406593406593,
+          "spearman_permutation_p_100k": 0.00021999780002199978,
+          "spearman_ci95": [
+            0.832967032967033,
+            0.8989010989010989
+          ],
+          "p_one_sided_boot": 9.999000099990002e-05,
+          "q_BH_16_permutation": 0.00039110720003911073
+        }
+      }
+    },
+    {
+      "dataset": "DroneVehicle",
+      "model": "yolo11n",
+      "n_blocks": 78,
+      "draws": 10000,
+      "seed": 42,
+      "block_scheme": "equal_block",
+      "max_full_sample_ap50_surrogate_diff": 5.527365612822965e-06,
+      "results": {
+        "L2": {
+          "spearman_point": 0.7098901098901099,
+          "spearman_permutation_p_100k": 0.005629943700562994,
+          "spearman_ci95": [
+            0.6483516483516484,
+            0.7758241758241758
+          ],
+          "p_one_sided_boot": 9.999000099990002e-05,
+          "q_BH_16_permutation": 0.007506591600750658
+        },
+        "L4": {
+          "spearman_point": 0.9384615384615385,
+          "spearman_permutation_p_100k": 9.99990000099999e-06,
+          "spearman_ci95": [
+            0.8857142857142857,
+            0.9428571428571428
+          ],
+          "p_one_sided_boot": 9.999000099990002e-05,
+          "q_BH_16_permutation": 3.999960000399996e-05
+        }
+      }
+    },
+    {
+      "dataset": "DroneVehicle",
+      "model": "yolo11s_seed42",
+      "n_blocks": 78,
+      "draws": 10000,
+      "seed": 42,
+      "block_scheme": "equal_block",
+      "max_full_sample_ap50_surrogate_diff": 9.39978314073997e-08,
+      "results": {
+        "L2": {
+          "spearman_point": 0.5208791208791209,
+          "spearman_permutation_p_100k": 0.059239407605923944,
+          "spearman_ci95": [
+            0.4065934065934066,
+            0.5517582417582402
+          ],
+          "p_one_sided_boot": 9.999000099990002e-05,
+          "q_BH_16_permutation": 0.059239407605923944
+        },
+        "L4": {
+          "spearman_point": 0.9164835164835164,
+          "spearman_permutation_p_100k": 1.999980000199998e-05,
+          "spearman_ci95": [
+            0.8637362637362638,
+            0.9164835164835164
+          ],
+          "p_one_sided_boot": 9.999000099990002e-05,
+          "q_BH_16_permutation": 6.399936000639994e-05
+        }
+      }
+    },
+    {
+      "dataset": "UAVDT",
+      "model": "faster_rcnn_r50_fpn_seed42",
+      "n_blocks": 12,
+      "draws": 10000,
+      "seed": 42,
+      "block_scheme": "equal_block",
+      "max_full_sample_ap50_surrogate_diff": 5.551115123125783e-17,
+      "results": {
+        "L2": {
+          "spearman_point": 0.8725274725274725,
+          "spearman_permutation_p_100k": 0.00011999880001199988,
+          "spearman_ci95": [
+            0.5208791208791209,
+            0.9604395604395605
+          ],
+          "p_one_sided_boot": 0.00029997000299970003,
+          "q_BH_16_permutation": 0.00023999760002399976
+        },
+        "L4": {
+          "spearman_point": 0.9692307692307692,
+          "spearman_permutation_p_100k": 9.99990000099999e-06,
+          "spearman_ci95": [
+            0.8813186813186813,
+            0.9824175824175824
+          ],
+          "p_one_sided_boot": 9.999000099990002e-05,
+          "q_BH_16_permutation": 3.999960000399996e-05
+        }
+      }
+    },
+    {
+      "dataset": "UAVDT",
+      "model": "rtdetr_l",
+      "n_blocks": 12,
+      "draws": 10000,
+      "seed": 42,
+      "block_scheme": "equal_block",
+      "max_full_sample_ap50_surrogate_diff": 3.1067029183096118e-06,
+      "results": {
+        "L2": {
+          "spearman_point": 0.6659340659340659,
+          "spearman_permutation_p_100k": 0.012069879301206989,
+          "spearman_ci95": [
+            0.3010989010989011,
+            0.8067032967032951
+          ],
+          "p_one_sided_boot": 9.999000099990002e-05,
+          "q_BH_16_permutation": 0.013794147772807987
+        },
+        "L4": {
+          "spearman_point": 0.8021978021978022,
+          "spearman_permutation_p_100k": 0.0006999930000699993,
+          "spearman_ci95": [
+            0.4724175824175825,
+            0.9340659340659341
+          ],
+          "p_one_sided_boot": 9.999000099990002e-05,
+          "q_BH_16_permutation": 0.001119988800111999
+        }
+      }
+    },
+    {
+      "dataset": "UAVDT",
+      "model": "yolo11n",
+      "n_blocks": 12,
+      "draws": 10000,
+      "seed": 42,
+      "block_scheme": "equal_block",
+      "max_full_sample_ap50_surrogate_diff": 1.1105428038282739e-07,
+      "results": {
+        "L2": {
+          "spearman_point": 0.9252747252747253,
+          "spearman_permutation_p_100k": 3.999960000399996e-05,
+          "spearman_ci95": [
+            0.33186813186813185,
+            0.9252747252747253
+          ],
+          "p_one_sided_boot": 9.999000099990002e-05,
+          "q_BH_16_permutation": 9.142765715199992e-05
+        },
+        "L4": {
+          "spearman_point": 0.9428571428571428,
+          "spearman_permutation_p_100k": 9.99990000099999e-06,
+          "spearman_ci95": [
+            0.8681318681318682,
+            0.978021978021978
+          ],
+          "p_one_sided_boot": 9.999000099990002e-05,
+          "q_BH_16_permutation": 3.999960000399996e-05
+        }
+      }
+    },
+    {
+      "dataset": "UAVDT",
+      "model": "yolo11s_seed42",
+      "n_blocks": 12,
+      "draws": 10000,
+      "seed": 42,
+      "block_scheme": "equal_block",
+      "max_full_sample_ap50_surrogate_diff": 7.229627992377807e-07,
+      "results": {
+        "L2": {
+          "spearman_point": 0.643956043956044,
+          "spearman_permutation_p_100k": 0.014409855901440985,
+          "spearman_ci95": [
+            0.12087912087912088,
+            0.7978021978021979
+          ],
+          "p_one_sided_boot": 0.007899210078992101,
+          "q_BH_16_permutation": 0.01537051296153705
+        },
+        "L4": {
+          "spearman_point": 0.9384615384615385,
+          "spearman_permutation_p_100k": 9.99990000099999e-06,
+          "spearman_ci95": [
+            0.7538461538461538,
+            0.9736263736263736
+          ],
+          "p_one_sided_boot": 9.999000099990002e-05,
+          "q_BH_16_permutation": 3.999960000399996e-05
+        }
+      }
+    }
+  ]
+}

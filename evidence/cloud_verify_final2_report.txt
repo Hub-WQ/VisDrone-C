@@ -1,0 +1,45 @@
+== D-fix. Δ_rain 从种子分布 npy 重算 ==
+PASS Dfix yolo11n  pt=-0.0410 CI=[-0.0465,-0.0361] want=(-0.041, -0.046, -0.036)
+PASS Dfix yolo11s_seed42  pt=-0.0477 CI=[-0.0544,-0.0417] want=(-0.048, -0.054, -0.042)
+PASS Dfix rtdetr_l  pt=-0.0524 CI=[-0.0628,-0.0434] want=(-0.052, -0.063, -0.043)
+PASS Dfix faster_rcnn_r50_fpn_seed42  pt=-0.0700 CI=[-0.0794,-0.0610] want=(-0.07, -0.079, -0.061)
+PASS Dfix yolo11s_seed123  pt=-0.0558 CI=[-0.0655,-0.0479] want=(-0.056, -0.065, -0.048)
+PASS Dfix yolo11s_seed456  pt=-0.0436 CI=[-0.0510,-0.0365] want=(-0.044, -0.051, -0.037)
+PASS Dfix faster_rcnn_r50_fpn_seed123  pt=-0.0655 CI=[-0.0733,-0.0578] want=(-0.066, -0.073, -0.058)
+PASS Dfix faster_rcnn_r50_fpn_seed456  pt=-0.0631 CI=[-0.0716,-0.0552] want=(-0.064, -0.072, -0.055)
+PASS Dfix pooled -0.055[-0.061,-0.049]  pt=-0.0549 CI=[-0.0608,-0.0492]
+== H-fix. HazyDet + holm + 夜间桶 p ==
+  full [0.370,0.435] sub [0.243,0.332]
+PASS Hfix full 0.37-0.43
+PASS Hfix sub 0.24-0.33
+  gap 合并（draw 层）:
+    gap_fog pooled pt=-0.0371 CI=[-0.0435,-0.0312] (论文 -0.037[-0.044,-0.031])
+    gap_noise pooled pt=-0.0421 CI=[-0.0493,-0.0347] (论文 -0.042[-0.049,-0.035])
+  夜间桶逐实例 p_one:
+    yolo11s_seed42: rd=0.346 p=0.147
+    yolo11s_seed123: rd=0.300 p=0.186
+    yolo11s_seed456: rd=0.327 p=0.107
+    yolo11n: rd=0.386 p=0.098
+    rtdetr_l: rd=0.235 p=0.137
+    faster_rcnn_r50_fpn_seed42: rd=0.344 p=0.197
+    faster_rcnn_r50_fpn_seed123: rd=0.303 p=0.255
+    faster_rcnn_r50_fpn_seed456: rd=0.363 p=0.183
+  holm: {"hazydet|yolo11s_seed42": 0.03196803196803197, "hazydet|yolo11s_seed123": 0.03196803196803197, "hazydet|yolo11s_seed456": 0.03196803196803197, "hazydet|yolo11n": 0.03196803196803197, "hazydet|rtdetr_l": 0.03196803196803197, "hazydet|faster_rcnn_r50_fpn_seed42": 0.03196803196803197, "hazydet|faster_rcnn_r50_fpn_seed123": 0.03196803196803197, "hazydet|faster_rcnn_r50_fpn_seed456": 0.03196803196803197, "visdrone|yolo11n": 1.0, "visdrone|yolo11s_seed456": 1.0, "visdrone|rtdetr_l": 1.0, "visdrone|yolo11s_seed42": 1.0, "visdrone|faster_rcnn_r50_fpn_seed456": 1.0, "visdrone|yolo11s_seed123": 1.0, "visdrone|faster_rcnn_r50_fpn_seed42": 1.0, "uavdt_fog|rtdetr_l": 1.0, "visdrone|faster_rcnn_r50_fpn_seed123": 1.0, "uavdt_fog|yolo11s_seed42": 1.0, "uavdt_fog|yolo11n": 1.0, "uavdt_fog|yolo11s_seed456": 1.0, "uavdt_fog|faster_rcnn_r50_fpn_seed42": 1.0, "uavdt_fog|yolo11s_seed123": 1.0, "uavdt_fog|faster_rcnn_r50_fpn_seed123": 1.0, "uavdt_fog|faster_rcnn_r50_fpn_seed456": 1.0, "uavdt_night|rtdetr_l": 1.0, "uavdt_night|yolo11s_seed42": 1.0, "uavdt_night|yolo11s_seed456": 1.0, "uavdt_night|yolo11s_seed123": 1.0, "uavdt_night|yolo11n": 1.0, "uavdt_night|faster_rcnn_r50_fpn_seed42": 1.0, "uavdt_nigh
+== I. L6 黄昏 ==
+  yolo11s_seed42: dusk=0.634 day=0.501 rd=0.133 n_dusk=52 n_day=45 blocks=7
+  yolo11s_seed123: dusk=0.550 day=0.530 rd=0.021 n_dusk=52 n_day=45 blocks=7
+  yolo11s_seed456: dusk=0.632 day=0.568 rd=0.064 n_dusk=52 n_day=45 blocks=7
+  yolo11n: dusk=0.371 day=0.499 rd=-0.129 n_dusk=52 n_day=45 blocks=7
+  rtdetr_l: dusk=0.726 day=0.694 rd=0.032 n_dusk=52 n_day=45 blocks=7
+  faster_rcnn_r50_fpn_seed42: dusk=0.510 day=0.518 rd=-0.008 n_dusk=52 n_day=45 blocks=7
+  符号: ['+', '0', '+', '-', '0', '0'] 2 正 1 负 3 平
+== J. E1 渲染审计 ==
+  yolo11n: a05=-0.0295 a06=-0.0437 a07=-0.0139 a08=+0.0120 alpha*=0.754
+  yolo11s_seed42: a05=-0.0267 a06=-0.0435 a07=-0.0110 a08=+0.0167 alpha*=0.740
+  rtdetr_l: a05=-0.0289 a06=-0.0384 a07=-0.0148 a08=+0.0137 alpha*=0.752
+  faster_rcnn_r50_fpn_seed42: a05=-0.0441 a06=-0.0803 a07=-0.0175 a08=+0.0237 alpha*=0.742
+PASS J1 alpha* [0.740,0.754]  [0.740,0.754]
+PASS J2 四模型 a06_s170 均负  [-0.0437, -0.0435, -0.0384, -0.0803]
+  a05_s220 范围: -0.0441 -0.0267 (论文 E_scan -0.038~-0.080?)
+  判据B亮度对齐差异: [0.027, 0.034, 0.025, 0.057]
+PASS J3 亮度对齐 0.025-0.057  [0.025,0.057]

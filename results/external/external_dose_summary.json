@@ -1,0 +1,413 @@
+{
+  "status": "complete",
+  "datasets": {
+    "UAVDT": {
+      "clean": {
+        "brightness_mean": 119.46091204735026,
+        "contrast_mean": 54.54697392400711
+      },
+      "family_dose": {
+        "low_light": {
+          "L2": {
+            "brightness_mean": 85.89233046461744,
+            "brightness_delta_vs_clean": -33.56858158273282,
+            "contrast_mean": 56.92925520530171,
+            "contrast_delta_vs_clean": 2.3822812812945955
+          },
+          "L4": {
+            "brightness_mean": 71.46003359896231,
+            "brightness_delta_vs_clean": -48.00087844838795,
+            "contrast_mean": 56.255438686636836,
+            "contrast_delta_vs_clean": 1.708464762629724
+          }
+        },
+        "overexposure": {
+          "L2": {
+            "brightness_mean": 181.78199660803222,
+            "brightness_delta_vs_clean": 62.32108456068195,
+            "contrast_mean": 37.38468140381392,
+            "contrast_delta_vs_clean": -17.16229252019319
+          },
+          "L4": {
+            "brightness_mean": 232.78260332151328,
+            "brightness_delta_vs_clean": 113.32169127416302,
+            "contrast_mean": 13.602455397583185,
+            "contrast_delta_vs_clean": -40.94451852642393
+          }
+        },
+        "contrast_drop": {
+          "L2": {
+            "brightness_mean": 124.58456607341789,
+            "brightness_delta_vs_clean": 5.123654026067626,
+            "contrast_mean": 21.82106944115617,
+            "contrast_delta_vs_clean": -32.72590448285094
+          },
+          "L4": {
+            "brightness_mean": 127.5711606229727,
+            "brightness_delta_vs_clean": 8.110248575622435,
+            "contrast_mean": 2.7371061751617356,
+            "contrast_delta_vs_clean": -51.80986774884538
+          }
+        },
+        "motion_blur": {
+          "L2": {
+            "brightness_mean": 119.45887129639556,
+            "brightness_delta_vs_clean": -0.0020407509547055724,
+            "contrast_mean": 49.47189885876955,
+            "contrast_delta_vs_clean": -5.075075065237563
+          },
+          "L4": {
+            "brightness_mean": 119.45877235189793,
+            "brightness_delta_vs_clean": -0.002139695452328283,
+            "contrast_mean": 47.675881497867024,
+            "contrast_delta_vs_clean": -6.871092426140088
+          }
+        },
+        "gaussian_blur": {
+          "L2": {
+            "brightness_mean": 119.45655020617771,
+            "brightness_delta_vs_clean": -0.004361841172553227,
+            "contrast_mean": 50.58216936057844,
+            "contrast_delta_vs_clean": -3.9648045634286717
+          },
+          "L4": {
+            "brightness_mean": 119.45557444652502,
+            "brightness_delta_vs_clean": -0.005337600825242816,
+            "contrast_mean": 49.6434247271715,
+            "contrast_delta_vs_clean": -4.903549196835613
+          }
+        },
+        "gaussian_noise": {
+          "L2": {
+            "brightness_mean": 118.93007291602513,
+            "brightness_delta_vs_clean": -0.5308391313251377,
+            "contrast_mean": 55.07072907388251,
+            "contrast_delta_vs_clean": 0.5237551498753987
+          },
+          "L4": {
+            "brightness_mean": 118.91332370316044,
+            "brightness_delta_vs_clean": -0.547588344189819,
+            "contrast_mean": 55.513553172718886,
+            "contrast_delta_vs_clean": 0.9665792487117741
+          }
+        },
+        "salt_pepper": {
+          "L2": {
+            "brightness_mean": 119.92519081044229,
+            "brightness_delta_vs_clean": 0.4642787630920253,
+            "contrast_mean": 65.93844560634834,
+            "contrast_delta_vs_clean": 11.391471682341226
+          },
+          "L4": {
+            "brightness_mean": 119.75615924527101,
+            "brightness_delta_vs_clean": 0.2952471979207445,
+            "contrast_mean": 73.762732033027,
+            "contrast_delta_vs_clean": 19.215758109019895
+          }
+        },
+        "fog": {
+          "L2": {
+            "brightness_mean": 200.38597730403674,
+            "brightness_delta_vs_clean": 80.92506525668648,
+            "contrast_mean": 21.823720609928554,
+            "contrast_delta_vs_clean": -32.72325331407856
+          },
+          "L4": {
+            "brightness_mean": 240.99560868165221,
+            "brightness_delta_vs_clean": 121.53469663430195,
+            "contrast_mean": 5.463645321330885,
+            "contrast_delta_vs_clean": -49.083328602676225
+          }
+        },
+        "rain": {
+          "L2": {
+            "brightness_mean": 123.7193500794749,
+            "brightness_delta_vs_clean": 4.258438032124644,
+            "contrast_mean": 56.226190089642984,
+            "contrast_delta_vs_clean": 1.6792161656358715
+          },
+          "L4": {
+            "brightness_mean": 126.6822985097823,
+            "brightness_delta_vs_clean": 7.2213864624320365,
+            "contrast_mean": 57.1584284054512,
+            "contrast_delta_vs_clean": 2.6114544814440848
+          }
+        },
+        "snow": {
+          "L2": {
+            "brightness_mean": 121.87285584304085,
+            "brightness_delta_vs_clean": 2.41194379569059,
+            "contrast_mean": 57.070217970060334,
+            "contrast_delta_vs_clean": 2.5232440460532217
+          },
+          "L4": {
+            "brightness_mean": 123.65603500094612,
+            "brightness_delta_vs_clean": 4.195122953595856,
+            "contrast_mean": 58.78504467434435,
+            "contrast_delta_vs_clean": 4.238070750337236
+          }
+        },
+        "lens_flare": {
+          "L2": {
+            "brightness_mean": 134.6121207764604,
+            "brightness_delta_vs_clean": 15.151208729110124,
+            "contrast_mean": 62.62760621769811,
+            "contrast_delta_vs_clean": 8.080632293690996
+          },
+          "L4": {
+            "brightness_mean": 157.4768924363421,
+            "brightness_delta_vs_clean": 38.015980388991835,
+            "contrast_mean": 64.83006243333362,
+            "contrast_delta_vs_clean": 10.283088509326511
+          }
+        },
+        "jpeg_compression": {
+          "L2": {
+            "brightness_mean": 119.44656732943056,
+            "brightness_delta_vs_clean": -0.014344717919698269,
+            "contrast_mean": 54.53645999250563,
+            "contrast_delta_vs_clean": -0.010513931501485274
+          },
+          "L4": {
+            "brightness_mean": 119.55533776423935,
+            "brightness_delta_vs_clean": 0.0944257168890914,
+            "contrast_mean": 53.82104405849096,
+            "contrast_delta_vs_clean": -0.7259298655161501
+          }
+        },
+        "resolution_drop": {
+          "L2": {
+            "brightness_mean": 119.40686394031712,
+            "brightness_delta_vs_clean": -0.05404810703313956,
+            "contrast_mean": 53.25512371027676,
+            "contrast_delta_vs_clean": -1.2918502137303491
+          },
+          "L4": {
+            "brightness_mean": 119.34833906057293,
+            "brightness_delta_vs_clean": -0.11257298677733729,
+            "contrast_mean": 52.97253265983069,
+            "contrast_delta_vs_clean": -1.5744412641764214
+          }
+        },
+        "color_shift": {
+          "L2": {
+            "brightness_mean": 119.83602915622997,
+            "brightness_delta_vs_clean": 0.3751171088797065,
+            "contrast_mean": 54.427617040901175,
+            "contrast_delta_vs_clean": -0.11935688310593662
+          },
+          "L4": {
+            "brightness_mean": 117.36770355316908,
+            "brightness_delta_vs_clean": -2.0932084941811837,
+            "contrast_mean": 54.82597333591595,
+            "contrast_delta_vs_clean": 0.2789994119088348
+          }
+        }
+      }
+    },
+    "DroneVehicle": {
+      "clean": {
+        "brightness_mean": 129.2666636275945,
+        "contrast_mean": 37.8583031909428
+      },
+      "family_dose": {
+        "low_light": {
+          "L2": {
+            "brightness_mean": 92.9562372155999,
+            "brightness_delta_vs_clean": -36.31042641199461,
+            "contrast_mean": 40.80442686471427,
+            "contrast_delta_vs_clean": 2.946123673771474
+          },
+          "L4": {
+            "brightness_mean": 76.49948959976298,
+            "brightness_delta_vs_clean": -52.76717402783153,
+            "contrast_mean": 40.83209379903995,
+            "contrast_delta_vs_clean": 2.973790608097154
+          }
+        },
+        "overexposure": {
+          "L2": {
+            "brightness_mean": 190.5769179593283,
+            "brightness_delta_vs_clean": 61.3102543317338,
+            "contrast_mean": 24.352678125528858,
+            "contrast_delta_vs_clean": -13.505625065413941
+          },
+          "L4": {
+            "brightness_mean": 236.1164812479511,
+            "brightness_delta_vs_clean": 106.84981762035659,
+            "contrast_mean": 8.303351495324595,
+            "contrast_delta_vs_clean": -29.554951695618204
+          }
+        },
+        "contrast_drop": {
+          "L2": {
+            "brightness_mean": 128.50711602413605,
+            "brightness_delta_vs_clean": -0.7595476034584578,
+            "contrast_mean": 15.147558307179159,
+            "contrast_delta_vs_clean": -22.71074488376364
+          },
+          "L4": {
+            "brightness_mean": 128.05968675586618,
+            "brightness_delta_vs_clean": -1.2069768717283296,
+            "contrast_mean": 1.9125651944005446,
+            "contrast_delta_vs_clean": -35.945737996542256
+          }
+        },
+        "motion_blur": {
+          "L2": {
+            "brightness_mean": 129.26672087488194,
+            "brightness_delta_vs_clean": 5.7247287429618154e-05,
+            "contrast_mean": 32.08668569799714,
+            "contrast_delta_vs_clean": -5.7716174929456585
+          },
+          "L4": {
+            "brightness_mean": 129.26679181993686,
+            "brightness_delta_vs_clean": 0.0001281923423448461,
+            "contrast_mean": 30.056593207303145,
+            "contrast_delta_vs_clean": -7.801709983639654
+          }
+        },
+        "gaussian_blur": {
+          "L2": {
+            "brightness_mean": 129.26653750404293,
+            "brightness_delta_vs_clean": -0.00012612355158125865,
+            "contrast_mean": 33.715526560102404,
+            "contrast_delta_vs_clean": -4.142776630840395
+          },
+          "L4": {
+            "brightness_mean": 129.26637786566948,
+            "brightness_delta_vs_clean": -0.0002857619250278276,
+            "contrast_mean": 32.64606382624462,
+            "contrast_delta_vs_clean": -5.212239364698178
+          }
+        },
+        "gaussian_noise": {
+          "L2": {
+            "brightness_mean": 128.74775479047463,
+            "brightness_delta_vs_clean": -0.5189088371198807,
+            "contrast_mean": 38.748109474640515,
+            "contrast_delta_vs_clean": 0.8898062836977161
+          },
+          "L4": {
+            "brightness_mean": 128.73838233309183,
+            "brightness_delta_vs_clean": -0.5282812945026762,
+            "contrast_mean": 39.48125039298013,
+            "contrast_delta_vs_clean": 1.6229472020373308
+          }
+        },
+        "salt_pepper": {
+          "L2": {
+            "brightness_mean": 128.75414409408165,
+            "brightness_delta_vs_clean": -0.5125195335128581,
+            "contrast_mean": 54.88794155369231,
+            "contrast_delta_vs_clean": 17.02963836274951
+          },
+          "L4": {
+            "brightness_mean": 127.78566332968042,
+            "brightness_delta_vs_clean": -1.4810002979140933,
+            "contrast_mean": 65.20051852392108,
+            "contrast_delta_vs_clean": 27.342215332978277
+          }
+        },
+        "fog": {
+          "L2": {
+            "brightness_mean": 204.30826681180153,
+            "brightness_delta_vs_clean": 75.04160318420702,
+            "contrast_mean": 15.15090842408438,
+            "contrast_delta_vs_clean": -22.70739476685842
+          },
+          "L4": {
+            "brightness_mean": 241.9777095279109,
+            "brightness_delta_vs_clean": 112.71104590031638,
+            "contrast_mean": 3.801671279033356,
+            "contrast_delta_vs_clean": -34.05663191190944
+          }
+        },
+        "rain": {
+          "L2": {
+            "brightness_mean": 132.97158858904933,
+            "brightness_delta_vs_clean": 3.7049249614548216,
+            "contrast_mean": 40.382893766990044,
+            "contrast_delta_vs_clean": 2.5245905760472453
+          },
+          "L4": {
+            "brightness_mean": 135.51105978699727,
+            "brightness_delta_vs_clean": 6.244396159402754,
+            "contrast_mean": 41.75784849320124,
+            "contrast_delta_vs_clean": 3.8995453022584385
+          }
+        },
+        "snow": {
+          "L2": {
+            "brightness_mean": 131.5033052827385,
+            "brightness_delta_vs_clean": 2.236641655143984,
+            "contrast_mean": 41.317961696970166,
+            "contrast_delta_vs_clean": 3.459658506027367
+          },
+          "L4": {
+            "brightness_mean": 133.15397630225888,
+            "brightness_delta_vs_clean": 3.887312674664372,
+            "contrast_mean": 43.54066627259778,
+            "contrast_delta_vs_clean": 5.682363081654984
+          }
+        },
+        "lens_flare": {
+          "L2": {
+            "brightness_mean": 155.18338364293746,
+            "brightness_delta_vs_clean": 25.916720015342946,
+            "contrast_mean": 51.330325952720486,
+            "contrast_delta_vs_clean": 13.472022761777687
+          },
+          "L4": {
+            "brightness_mean": 187.07874777184995,
+            "brightness_delta_vs_clean": 57.81208414425544,
+            "contrast_mean": 49.59595013206601,
+            "contrast_delta_vs_clean": 11.73764694112321
+          }
+        },
+        "jpeg_compression": {
+          "L2": {
+            "brightness_mean": 129.2679983326109,
+            "brightness_delta_vs_clean": 0.0013347050163758922,
+            "contrast_mean": 37.786805272891286,
+            "contrast_delta_vs_clean": -0.07149791805151295
+          },
+          "L4": {
+            "brightness_mean": 129.1334251966949,
+            "brightness_delta_vs_clean": -0.13323843089960974,
+            "contrast_mean": 37.468958161853,
+            "contrast_delta_vs_clean": -0.38934502908979596
+          }
+        },
+        "resolution_drop": {
+          "L2": {
+            "brightness_mean": 129.14350532349167,
+            "brightness_delta_vs_clean": -0.12315830410284434,
+            "contrast_mean": 36.73774415243279,
+            "contrast_delta_vs_clean": -1.1205590385100095
+          },
+          "L4": {
+            "brightness_mean": 129.1487555122954,
+            "brightness_delta_vs_clean": -0.11790811529911593,
+            "contrast_mean": 36.55476572404118,
+            "contrast_delta_vs_clean": -1.3035374669016164
+          }
+        },
+        "color_shift": {
+          "L2": {
+            "brightness_mean": 129.17224079333937,
+            "brightness_delta_vs_clean": -0.0944228342551412,
+            "contrast_mean": 37.47441260556528,
+            "contrast_delta_vs_clean": -0.38389058537752163
+          },
+          "L4": {
+            "brightness_mean": 128.83612607435865,
+            "brightness_delta_vs_clean": -0.4305375532358653,
+            "contrast_mean": 37.83886222690705,
+            "contrast_delta_vs_clean": -0.019440964035752017
+          }
+        }
+      }
+    }
+  }
+}

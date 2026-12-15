@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "models": [
+    "yolo11n",
+    "yolo11s_seed42",
+    "rtdetr_l",
+    "faster_rcnn_r50_fpn_seed42",
+    "yolo11s_seed123",
+    "yolo11s_seed456",
+    "faster_rcnn_r50_fpn_seed123",
+    "faster_rcnn_r50_fpn_seed456",
+    "yolo11n_seed123",
+    "yolo11n_seed456",
+    "rtdetr_l_seed123",
+    "rtdetr_l_seed456"
+  ],
+  "conditions": 124,
+  "rows": 1488,
+  "clean_rows": 12,
+  "degraded_conditions_per_model": 123,
+  "combined_metrics": "/root/autodl-tmp/antiuav_outputs/v3_order_shared/all124_12_vehicle_rebuild/all124_metrics_12.json",
+  "clean_vs_robustness": "/root/autodl-tmp/antiuav_outputs/v3_order_shared/all124_12_vehicle_rebuild/clean_vs_robustness_12.json"
+}

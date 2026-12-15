@@ -1,0 +1,37 @@
+{
+  "models": [
+    "yolo11n",
+    "yolo11s_seed42",
+    "rtdetr_l",
+    "faster_rcnn_r50_fpn_seed42",
+    "yolo11s_seed123",
+    "yolo11s_seed456",
+    "faster_rcnn_r50_fpn_seed123",
+    "faster_rcnn_r50_fpn_seed456",
+    "yolo11n_seed123",
+    "yolo11n_seed456",
+    "rtdetr_l_seed123",
+    "rtdetr_l_seed456"
+  ],
+  "spearman_clean_mAP50_vs_mean_RD_mAP50": -0.6923076923076923,
+  "permutation_p_two_sided_100k": 0.015849841501584985,
+  "leave_one_family_out": {
+    "yolo11n": {
+      "n_models": 9,
+      "spearman": -0.9833333333333333
+    },
+    "yolo11s": {
+      "n_models": 9,
+      "spearman": -0.5166666666666667
+    },
+    "rtdetr_l": {
+      "n_models": 9,
+      "spearman": -0.2833333333333333
+    },
+    "faster_rcnn_r50_fpn": {
+      "n_models": 9,
+      "spearman": -0.8666666666666667
+    }
+  },
+  "interpretation_limit": "This is a correlation over 12 fixed trained model instances from four architecture families, not a population-level architecture effect."
+}

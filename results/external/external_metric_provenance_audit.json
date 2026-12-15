@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "datasets": {
+    "UAVDT": {
+      "status": "complete",
+      "metrics_rows": 216,
+      "unique_metric_keys": 216,
+      "gzip_files_hashed": 216,
+      "storage_gzip": 216,
+      "failures": []
+    },
+    "DroneVehicle": {
+      "status": "complete",
+      "metrics_rows": 216,
+      "unique_metric_keys": 216,
+      "gzip_files_hashed": 216,
+      "storage_gzip": 216,
+      "failures": []
+    }
+  },
+  "failures": []
+}

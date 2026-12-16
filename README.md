@@ -24,18 +24,6 @@ intermediates.
 - Final aggregate tables and JSON summaries used by the manuscript.
 - Pre-registration and checksum evidence, plus self-contained regression tests.
 
-## What is intentionally not included
-
-- VisDrone source images or generated VisDrone-C images.
-- UAVDT, DroneVehicle, HazyDet, or other third-party images.
-- Model weights (`*.pt`, `*.pth`) and training caches.
-- Per-image detection files and failed, preliminary, quarantine, or smoke runs.
-- Run logs, PID files, local environment files, and obsolete archives.
-
-Obtain third-party datasets from their official providers and follow their
-licenses. See [data/README.md](data/README.md) and
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
 ## Repository layout
 
 | Path | Purpose |

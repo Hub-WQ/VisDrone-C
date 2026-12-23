@@ -1,7 +1,8 @@
 # VisDrone-C
 
-VisDrone-C is a composite-degradation benchmark and generation-validity audit
-framework for UAV remote-sensing object detection. It evaluates whether
+VisDrone-C is a reference benchmark infrastructure for generation-validity
+auditing of UAV object detection under composite degradations. It evaluates
+whether
 composite degradation causes damage beyond the strongest single component and
 whether an observed interaction is attributable to a physical degradation
 mechanism, a rendering implementation, or the order in which operators are
@@ -18,6 +19,8 @@ intermediates.
 - Base benchmark generation scripts for the 124 VisDrone-C conditions.
 - Order-shared rendering, inference, paired block bootstrap, and C2 renderer
   audit scripts.
+- Linear-exposure and additive-radiance operator-limit controls for audit
+  implementation checks.
 - Evaluation and aggregation code for the 12 fixed model instances across four
   detection paradigms.
 - External-validation and real-fog analysis scripts and frozen manifests.
@@ -38,6 +41,7 @@ intermediates.
 | `decomposition_pack/` | Decomposition and scale-bucket analysis |
 | `frcnn/` | MMDetection configurations and Faster R-CNN evaluation interface |
 | `order_cases/` | Shared cache and frozen order-audit protocol |
+| `e1_comm_pack/` | Linear-exposure operator limit and commensurability check |
 | `vendor/` | Vendored MIT-licensed `remotezip` helper for range downloads |
 | `data/manifests/` | Attribution, F2, and frozen external-split manifests |
 | `results/` | Final aggregate results corresponding to the manuscript |
@@ -112,7 +116,7 @@ with `VISDRONE_C_ROOT`, `VISDRONE_C_DATA_ROOT`, and
 
 1. Download VisDrone2019-DET train/val from the official provider and unpack it
    under `data/VisDrone/`.
-2. Prepare YOLO-format labels and the 94 base conditions:
+2. Prepare YOLO-format labels and generate the 124 base conditions:
 
 ```bash
 python scripts/01_download_visdrone.py

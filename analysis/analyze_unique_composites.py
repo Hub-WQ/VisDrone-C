@@ -195,6 +195,33 @@ def main() -> None:
                 }
             )
 
+    repeated_units = [
+        unit for unit in units if len(unit["realizations"]) > 1
+    ]
+    canonical_total = len(condition_rows)
+    canonical_positive = sum(
+        row["delta_max_mAP50"] > 0 for row in condition_rows
+    )
+    repeated_rows = [
+        row for row in condition_rows if row["n_realizations"] > 1
+    ]
+    nominal_total = 0
+    nominal_positive = 0
+    for model in models:
+        for unit in units:
+            for realization in unit["realizations"]:
+                nominal_total += 1
+                nominal_positive += int(
+                    unit_delta(
+                        rows,
+                        model,
+                        unit,
+                        realization,
+                        "mAP50",
+                    )
+                    > 0
+                )
+
     summaries = []
     for model in models:
         model_rows = [row for row in condition_rows if row["model"] == model]
@@ -230,10 +257,44 @@ def main() -> None:
     output = {
         "status": "complete",
         "definition": (
-            "33 unique component/severity units; F2 duplicates of C1/C2/C6 "
-            "are realizations, not separate units"
+            "33 unique unordered component/severity units; the canonical "
+            "summary uses one condition per unit, while the nominal summary "
+            "retains all F2 order or random-realization conditions"
         ),
         "models": list(models),
+        "canonical_summary": {
+            "n_unique_units": len(units),
+            "n_model_unit_observations": canonical_total,
+            "n_positive_mAP50": canonical_positive,
+            "positive_fraction_mAP50": (
+                canonical_positive / canonical_total
+                if canonical_total
+                else None
+            ),
+        },
+        "nominal_summary": {
+            "n_composite_conditions": sum(
+                len(unit["realizations"]) for unit in units
+            ),
+            "n_model_observations": nominal_total,
+            "n_positive_mAP50": nominal_positive,
+            "positive_fraction_mAP50": (
+                nominal_positive / nominal_total
+                if nominal_total
+                else None
+            ),
+        },
+        "repeated_realization_summary": {
+            "n_repeated_units": len(repeated_units),
+            "n_repeated_model_unit_cases": len(repeated_rows),
+            "n_canonical_positive_mAP50": sum(
+                row["delta_max_mAP50"] > 0 for row in repeated_rows
+            ),
+            "n_all_realizations_positive_mAP50": sum(
+                row["realization_delta_min_mAP50"] > 0
+                for row in repeated_rows
+            ),
+        },
         "rows": condition_rows,
         "model_summary": summaries,
     }

@@ -85,6 +85,24 @@ def main() -> None:
             abs(summary["mean_delta_max_mAP50"] - 0.2) < 1e-12
             for summary in result["model_summary"]
         )
+        assert result["canonical_summary"] == {
+            "n_unique_units": 33,
+            "n_model_unit_observations": 132,
+            "n_positive_mAP50": 132,
+            "positive_fraction_mAP50": 1.0,
+        }
+        assert result["nominal_summary"] == {
+            "n_composite_conditions": 42,
+            "n_model_observations": 168,
+            "n_positive_mAP50": 168,
+            "positive_fraction_mAP50": 1.0,
+        }
+        assert result["repeated_realization_summary"] == {
+            "n_repeated_units": 9,
+            "n_repeated_model_unit_cases": 36,
+            "n_canonical_positive_mAP50": 36,
+            "n_all_realizations_positive_mAP50": 36,
+        }
     print("ANALYZE_UNIQUE_COMPOSITES_REGRESSION_OK")
 
 

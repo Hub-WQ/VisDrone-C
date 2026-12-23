@@ -1,16 +1,16 @@
 cff-version: 1.2.0
 message: "If you use VisDrone-C, please cite the accompanying manuscript."
-title: "VisDrone-C: A Composite Degradation Benchmark and Generation-Validity Audit Framework for UAV Remote Sensing Object Detection"
+title: "A Generation-Validity Audit Framework for Composite-Degradation Evaluation of UAV Object Detection"
 type: software
 version: 1.0.0
 date-released: 2026-12-15
 license: MIT
 keywords:
-  - UAV remote sensing
-  - object detection
+  - UAV object detection
   - composite degradation
-  - robustness benchmark
-  - generation validity
+  - generation-validity audit
+  - robustness evaluation
+  - synthetic degradation
 authors:
   - family-names: Chen
     given-names: Haoze
@@ -26,9 +26,6 @@ authors:
     affiliation: "College of Equipment Management and Support, Chinese People's Armed Police Force Engineering University, Xi'an 710086, Shaanxi, China"
   - family-names: Li
     given-names: Wenhao
-    affiliation: "College of Equipment Management and Support, Chinese People's Armed Police Force Engineering University, Xi'an 710086, Shaanxi, China"
-  - family-names: Wang
-    given-names: Yuxiao
     affiliation: "College of Equipment Management and Support, Chinese People's Armed Police Force Engineering University, Xi'an 710086, Shaanxi, China"
   - family-names: Wang
     given-names: Kai

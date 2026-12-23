@@ -1,6 +1,6 @@
 {
   "status": "complete",
-  "definition": "33 unique component/severity units; F2 duplicates of C1/C2/C6 are realizations, not separate units",
+  "definition": "33 unique unordered component/severity units; the canonical summary uses one condition per unit, while the nominal summary retains all F2 order or random-realization conditions",
   "models": [
     "yolo11n",
     "yolo11s_seed42",
@@ -15,6 +15,24 @@
     "yolo11n_seed123",
     "yolo11n_seed456"
   ],
+  "canonical_summary": {
+    "n_unique_units": 33,
+    "n_model_unit_observations": 396,
+    "n_positive_mAP50": 369,
+    "positive_fraction_mAP50": 0.9318181818181818
+  },
+  "nominal_summary": {
+    "n_composite_conditions": 42,
+    "n_model_observations": 504,
+    "n_positive_mAP50": 440,
+    "positive_fraction_mAP50": 0.873015873015873
+  },
+  "repeated_realization_summary": {
+    "n_repeated_units": 9,
+    "n_repeated_model_unit_cases": 108,
+    "n_canonical_positive_mAP50": 108,
+    "n_all_realizations_positive_mAP50": 71
+  },
   "rows": [
     {
       "model": "yolo11n",
@@ -7149,18 +7167,18 @@
     {
       "model": "yolo11n",
       "n_unique_units": 33,
-      "mean_delta_max_mAP50": 0.07566507594838515,
-      "mean_delta_max_mAP50_95": 0.07684342059594552,
-      "mean_canonical_non_c8_delta_max_mAP50": 0.06974854677617333,
+      "mean_delta_max_mAP50": 0.07566507594838516,
+      "mean_delta_max_mAP50_95": 0.07684342059594554,
+      "mean_canonical_non_c8_delta_max_mAP50": 0.06974854677617334,
       "positive_units_mAP50": 30,
       "positive_units_mAP50_95": 31
     },
     {
       "model": "yolo11s_seed42",
       "n_unique_units": 33,
-      "mean_delta_max_mAP50": 0.08600213023551025,
+      "mean_delta_max_mAP50": 0.08600213023551023,
       "mean_delta_max_mAP50_95": 0.08634303850339721,
-      "mean_canonical_non_c8_delta_max_mAP50": 0.08022502778333783,
+      "mean_canonical_non_c8_delta_max_mAP50": 0.08022502778333782,
       "positive_units_mAP50": 31,
       "positive_units_mAP50_95": 31
     },
@@ -7169,15 +7187,15 @@
       "n_unique_units": 33,
       "mean_delta_max_mAP50": 0.08775573625404215,
       "mean_delta_max_mAP50_95": 0.08784152995808524,
-      "mean_canonical_non_c8_delta_max_mAP50": 0.08143762433544441,
+      "mean_canonical_non_c8_delta_max_mAP50": 0.08143762433544442,
       "positive_units_mAP50": 30,
       "positive_units_mAP50_95": 31
     },
     {
       "model": "yolo11s_seed456",
       "n_unique_units": 33,
-      "mean_delta_max_mAP50": 0.08354969542081335,
-      "mean_delta_max_mAP50_95": 0.08251515120960615,
+      "mean_delta_max_mAP50": 0.08354969542081334,
+      "mean_delta_max_mAP50_95": 0.08251515120960613,
       "mean_canonical_non_c8_delta_max_mAP50": 0.07859527035548244,
       "positive_units_mAP50": 31,
       "positive_units_mAP50_95": 32
@@ -7185,7 +7203,7 @@
     {
       "model": "rtdetr_l",
       "n_unique_units": 33,
-      "mean_delta_max_mAP50": 0.08476488435640056,
+      "mean_delta_max_mAP50": 0.08476488435640057,
       "mean_delta_max_mAP50_95": 0.0810345813054471,
       "mean_canonical_non_c8_delta_max_mAP50": 0.0735619012819828,
       "positive_units_mAP50": 30,
@@ -7194,8 +7212,8 @@
     {
       "model": "rtdetr_l_seed123",
       "n_unique_units": 33,
-      "mean_delta_max_mAP50": 0.09045537951789023,
-      "mean_delta_max_mAP50_95": 0.08772383093262195,
+      "mean_delta_max_mAP50": 0.09045537951789025,
+      "mean_delta_max_mAP50_95": 0.08772383093262193,
       "mean_canonical_non_c8_delta_max_mAP50": 0.07869732342677657,
       "positive_units_mAP50": 31,
       "positive_units_mAP50_95": 32
@@ -7203,18 +7221,18 @@
     {
       "model": "rtdetr_l_seed456",
       "n_unique_units": 33,
-      "mean_delta_max_mAP50": 0.08571381291733379,
+      "mean_delta_max_mAP50": 0.0857138129173338,
       "mean_delta_max_mAP50_95": 0.08094895074936395,
-      "mean_canonical_non_c8_delta_max_mAP50": 0.07632421071731817,
+      "mean_canonical_non_c8_delta_max_mAP50": 0.07632421071731818,
       "positive_units_mAP50": 33,
       "positive_units_mAP50_95": 33
     },
     {
       "model": "faster_rcnn_r50_fpn_seed42",
       "n_unique_units": 33,
-      "mean_delta_max_mAP50": 0.08391628870640218,
+      "mean_delta_max_mAP50": 0.08391628870640216,
       "mean_delta_max_mAP50_95": 0.07988654493520417,
-      "mean_canonical_non_c8_delta_max_mAP50": 0.07112971905708045,
+      "mean_canonical_non_c8_delta_max_mAP50": 0.0711297190570804,
       "positive_units_mAP50": 31,
       "positive_units_mAP50_95": 31
     },
@@ -7222,8 +7240,8 @@
       "model": "faster_rcnn_r50_fpn_seed123",
       "n_unique_units": 33,
       "mean_delta_max_mAP50": 0.07629647288903775,
-      "mean_delta_max_mAP50_95": 0.07266253719392167,
-      "mean_canonical_non_c8_delta_max_mAP50": 0.06556326469989777,
+      "mean_delta_max_mAP50_95": 0.07266253719392168,
+      "mean_canonical_non_c8_delta_max_mAP50": 0.06556326469989779,
       "positive_units_mAP50": 30,
       "positive_units_mAP50_95": 31
     },
@@ -7231,7 +7249,7 @@
       "model": "faster_rcnn_r50_fpn_seed456",
       "n_unique_units": 33,
       "mean_delta_max_mAP50": 0.07947915066967144,
-      "mean_delta_max_mAP50_95": 0.07584627410135032,
+      "mean_delta_max_mAP50_95": 0.07584627410135034,
       "mean_canonical_non_c8_delta_max_mAP50": 0.06816964415187686,
       "positive_units_mAP50": 31,
       "positive_units_mAP50_95": 31
@@ -7239,8 +7257,8 @@
     {
       "model": "yolo11n_seed123",
       "n_unique_units": 33,
-      "mean_delta_max_mAP50": 0.07776528929431094,
-      "mean_delta_max_mAP50_95": 0.07862271867552421,
+      "mean_delta_max_mAP50": 0.07776528929431092,
+      "mean_delta_max_mAP50_95": 0.07862271867552424,
       "mean_canonical_non_c8_delta_max_mAP50": 0.0703459352208753,
       "positive_units_mAP50": 31,
       "positive_units_mAP50_95": 30
@@ -7250,7 +7268,7 @@
       "n_unique_units": 33,
       "mean_delta_max_mAP50": 0.077368846227901,
       "mean_delta_max_mAP50_95": 0.07733813650608218,
-      "mean_canonical_non_c8_delta_max_mAP50": 0.07042074902156911,
+      "mean_canonical_non_c8_delta_max_mAP50": 0.0704207490215691,
       "positive_units_mAP50": 30,
       "positive_units_mAP50_95": 31
     }

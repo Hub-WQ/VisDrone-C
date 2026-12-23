@@ -14,7 +14,7 @@ Detection outputs are evaluated on the same image set and model instance.
 
 1. **Order exchangeability**: compare forward and reverse application of the
    same components. The endpoint metric is the mAP50 difference
-   \(\Delta_{\mathrm{order}} = A_{\mathrm{forward}} - A_{\mathrm{reverse}}\).
+   \(\Delta_{\mathrm{order}} = A_{\mathrm{reverse}} - A_{\mathrm{forward}}\).
 2. **Renderer sensitivity**: replace the painted rain implementation with
    additive and physically motivated near-field renderers under matched
    parameters and image content.

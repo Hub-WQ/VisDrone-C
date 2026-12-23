@@ -116,7 +116,10 @@ python analysis_pack/bootstrap_ci_visdrone.py --help
 ```
 
 The final packaged counterpart of the combined metrics is
-`results/benchmark/all124_12/`.
+`results/benchmark/all124_12/`. The `unique_composites_33_12.json` summary also
+reports `canonical_summary`, `nominal_summary`, and
+`repeated_realization_summary`, which back the 369/396 and 440/504 counts and
+the 71/108 repeated-realization sign-stability count used in the manuscript.
 
 ## 5. Run the order and renderer audit
 
